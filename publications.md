@@ -3,9 +3,13 @@ layout: default
 ---
 ### SELECTED PUBLICATIONS  
 
+Liu, W., **Y. Zhou**, & H. Yue (2026). Fault Damage Zones Q Value Determination From Spectra Decay Analysis and Its Application to the 2019 Ridgecrest Aftershock Sequence. *Seismological Research Letters*; doi: [10.1785/0220250403](https://doi.org/10.1785/0220250403)  
+
 Wang, B., B. Wu<sup>`*`</sup>, & **Y. Zhou**<sup>`*`</sup> (2026). Reinterpreting the Recurrence Time–Moment Relation of Global Repeating Earthquakes: A Scattered Data Cloud Bounded by Crack-model Physics. *Journal of Geophysical Research: Solid Earth*; 131(7). doi: [10.1029/2025JB033433](https://doi.org/10.1029/2025JB033433)  
 
 Wang, Z., **Y. Zhou**<sup>`*`</sup>, Y. Li, & L. Chang<sup>`*`</sup> (2026). Seismological Constraints on Present-day Oblique-Normal Faulting Along the Deqin-Zhongdian-Daju Fault System. *Tectonophysics*; 231219. doi: [10.1016/j.tecto.2026.231219](https://doi.org/10.1016/j.tecto.2026.231219)  
+
+**Zhou, Y.** & S. Zhou<sup>`*`</sup> (2026). Rethinking the Advances and Challenges of Contemporary Auto-Cataloging Workflows: In the AI Processing Era. *Earth Science*; 51(2): 690–702. doi: [10.3799/dqkx.2025.177](https://doi.org/10.3799/dqkx.2025.177) (in Chinese)  
 
 **Zhou, Y.**<sup>`*`</sup>, H. Ding, A. Ghosh, & Z. Ge (2025). AI-PAL: Self-Supervised AI Phase Picking via Rule-based Algorithm for Generalized Earthquake Detection. *Journal of Geophysical Research: Solid Earth*; doi: [10.1029/2025JB031294](https://doi.org/10.1029/2025JB031294)  
 
