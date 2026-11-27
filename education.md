@@ -116,17 +116,18 @@ Xiaojiang Fault Zone, 20 broad-band seismometers (2016/09)
 * * *
 ## SERVICES  
 * I serve as an early career representative on the AGU Seismology section executive committee (2024-2026). 
+* I serve as a member of the Outstanding Emerging Presenters (OEP) Review Committee for the AGU Seismology Section (2027).
 * I serve as an organizer for the Hewett Club Speaker Series of the EPS department, UCR (2022-2023).
 * I serve as volunteer in the Education Outreach Program (GEOP) of the EPS department, UCR, including ShakeOut in UCR campus and “Night of Art and Innovation” (2021-2022), “Classroom presentation on Earthquakes” in Camino Real elementary school (2022)
 * I serve as judge for Outstanding Student Presentation Awards (OSPA) of AGU Fall Meeting (2021 & 2023-2025)
 * I serve as reviewer for Outstanding Emerging Presenters (OEP) Program of AGU Fall Meeting (2026)
-* I serve as reviewer for multiple journals and >100 manuscripts, including:  
+* I serve as reviewer for multiple journals and >150 manuscripts, including:  
 *Journal of Geophysical Research: Solid Earth*  
 *Earth and Planetary Science Letters*  
 *Geophysical Research Letters*  
 *Communications Earth & Environment*  
-*Seismological Research Letters*  
 *Geophysical Journal International*  
+*Seismological Research Letters*  
 *Bulletin of the Seismological Society of America*  
 *Tectonophysics*  
 *Science China – Earth Science*  
@@ -134,8 +135,12 @@ Xiaojiang Fault Zone, 20 broad-band seismometers (2016/09)
 *Scientific Reports*  
 *Seismica*  
 *Earthquake Science*  
+*Earth and Space Science*  
+*Journal of Seismology*  
 *Earthquake Research Advances*  
 *Artificial Intelligence in Geosciences*  
+*Computers and Geosciences*  
+*Journal of Geophysical Research: Machine Learning and Computation*  
 *Chinese Journal of Geophysics (in Chinese)*  
 *Journal of Asian Earth Sciences*  
 *Journal of African Earth Sciences*  
