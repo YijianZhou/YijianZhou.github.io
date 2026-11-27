@@ -47,6 +47,9 @@ Luo, H., **Y. Zhou**, Z. Zhao, T. Wang, H. Yue, X. Song, & R. Bürgmann (2025/12
 ## INVITED TALKS
 
 ### 2026  
+- **Causal Mechanisms of Induced Earthquakes in the Delaware Basin Revealed by Microseismicity Burstiness and Migration at Cluster-Level**  
+    Invited by University of Southern California, Lithospheric Deformation Seminar, CA, USA (2026/11, upcoming)  
+
 - **Causal Mechanisms of Induced Earthquakes in the Delaware Basin Revealed by Cluster-Level Microseismicity Characterization**  
     Invited by UC Berkeley, BSL Seminar, CA, USA (2026/10)  
 
