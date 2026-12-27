@@ -18,6 +18,9 @@ Currently, I am a Postdoctoral Scholar Research Associate in Geology at Caltech,
 * * *
 ## News and Events  
 
+**[2026.12] What if we didn't have to please editors and reviewers?**  
+I did a little daydreaming about what academia could look like with AI agents :) Here's my new article on my personal WeChat account (in Chinese), [站在 AI Agent 元年的末尾，设想一个学术理想国](https://mp.weixin.qq.com/s/24wSBgEnAt_09ikxgWg9ow)  
+
 **[2026.12] AGU in San Francisco!**  
 From SCEC in Palm Springs in September to AGU in December, I've been talking about how we can get an earthquake catalog out in near real time for the Southern California Seismic Network (SCSN).  
 
