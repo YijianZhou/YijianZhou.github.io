@@ -33,6 +33,7 @@ FIELDS = [
 def references():
     papers = {}
     for line in (ROOT / "publications.md").read_text(encoding="utf-8").splitlines():
+        line = re.sub(r'^<span [^>]*>★</span> ', "", line)
         match = re.search(r"\((\d{4})\)\. (.+?)\. \*[^*]+\*.*?https://doi.org/([^)]+)", line)
         if match:
             year, title, doi = match.groups()

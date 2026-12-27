@@ -25,23 +25,53 @@
       @media (max-width: 520px) {
         .institution-logo { display: block; float: none; margin: 0 0 10px; }
       }
-      @media screen and (max-height: 720px) {
-        header, footer { position: static; }
+      .profile img { display: block; width: 100%; height: auto; margin-bottom: 8px; }
+      .profile p { margin-bottom: 10px; }
+      nav { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 16px 0 20px; }
+      nav a { padding: 3px 0; }
+      nav a[aria-current] { color: #333; font-weight: bold; }
+      section { overflow-wrap: anywhere; }
+      section img[width][height] { height: auto; }
+      .pick { color: #996000; }
+      @media screen and (min-width: 961px) {
+        header { position: sticky; top: 20px; max-height: calc(100vh - 40px); overflow-y: auto; }
+        nav { display: grid; gap: 1px; }
+        footer { position: static; clear: both; }
+      }
+      @media screen and (max-width: 960px) {
+        header { padding: 0; }
+        .profile { display: grid; grid-template-columns: min(36%, 150px) 1fr; gap: 14px; align-items: center; }
+        .profile img, .profile p:last-child { margin: 0; }
+        .profile h1 { font-size: clamp(19px, 5vw, 26px); margin-bottom: 8px; }
+        .profile p { overflow-wrap: anywhere; }
+        nav { gap: 4px 14px; }
+      }
+      @media screen and (min-width: 961px) {
+        .profile { display: flex; flex-direction: column; }
+        .profile h1 { order: -1; }
+        .profile .identity { display: contents; }
       }
     </style>
   </head>
   <body>
     <div class="wrapper">
       <header>
-        <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
-        <img src="{{ site.logo | relative_url }}" alt="Yijian Zhou">
-        <p>{{ site.description }}</p>
-        <p>
-          <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
-          <a href="{{ site.scholar_url | escape }}">Google Scholar</a> ·
-          <a href="https://github.com/YijianZhou">GitHub</a> ·
+        <div class="profile">
+          <img src="{{ site.logo | relative_url }}" width="270" height="270" alt="Yijian Zhou">
+          <div class="identity">
+            <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+            <p>{{ site.description }}</p>
+            <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+              <a href="{{ site.scholar_url | escape }}">Google Scholar</a> ·
+              <a href="https://github.com/YijianZhou">GitHub</a></p>
+          </div>
+        </div>
+        <nav aria-label="Main">
+          {% for item in site.navigation %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.name }}</a>
+          {% endfor %}
           <a href="{{ site.cv_url }}">CV</a>
-        </p>
+        </nav>
       </header>
       <section>
         {{ content }}
@@ -51,5 +81,17 @@
       </footer>
     </div>
     <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
+    <script>
+      // Includes paper links in the inline research timeline.
+      for (const link of document.querySelectorAll('a[href]:not([target]):not([download])')) {
+        const url = new URL(link.getAttribute('href'), document.baseURI);
+        if (!['http:', 'https:', 'file:'].includes(url.protocol)) continue;
+        const attachment = /\.(pdf|bib|png|jpe?g|webp|svg)$/i.test(url.pathname);
+        if (url.origin === location.origin && !attachment) continue;
+        link.setAttribute('target', '_blank');
+        link.relList.add('noopener');
+        link.setAttribute('title', 'Opens in a new tab');
+      }
+    </script>
   </body>
 </html>

@@ -5,30 +5,24 @@ layout: default
 
 I am an observational seismologist interested in earthquake physics, fault zone processes, and slow-to-fast earthquakes. I use high-resolution earthquake catalogs, statistics, and physical models to study how faults slip and what triggers natural and induced earthquakes.
 
-[![Research overview showing how regional seismic networks and AI phase picking reveal small earthquakes and map fault structure, from slow slip and repeating earthquakes to induced seismicity.](./figures/research-overview.png)](./figures/research-overview.png)
+<p><a href="./figures/research-overview.png"><img src="./figures/previews/research-overview.webp" width="1100" height="550" alt="Research overview showing how regional seismic networks and AI phase picking reveal small earthquakes and map fault structure, from slow slip and repeating earthquakes to induced seismicity."></a></p>
 
-I also develop [open-source software](https://github.com/YijianZhou) for earthquake detection and cataloging. Lately, I've been working on bringing AI phase picking into real-time earthquake monitoring in Southern California. You can follow my research on [Twitter](https://twitter.com/yijian_zhou), [Bluesky](https://bsky.app/profile/yijianzhou.bsky.social), [ResearchGate](https://www.researchgate.net/profile/Yijian-Zhou-3), and [Google Scholar](https://scholar.google.com/citations?user=JgxHkKgAAAAJ&hl=en).
+I also develop [open-source software](./software.html) for earthquake detection and cataloging. Lately, I've been working on bringing AI phase picking into real-time earthquake monitoring in Southern California. You can follow my research on [Twitter](https://twitter.com/yijian_zhou), [Bluesky](https://bsky.app/profile/yijianzhou.bsky.social), [ResearchGate](https://www.researchgate.net/profile/Yijian-Zhou-3), and [Google Scholar](https://scholar.google.com/citations?user=JgxHkKgAAAAJ&hl=en).
 
 Currently, I am a Postdoctoral Scholar Research Associate in Geology at Caltech, affiliated with the <a href="https://www.gps.caltech.edu/people/yijian-zhou" style="font-weight: normal;">Division of Geological and Planetary Sciences (GPS)</a> and the <a href="https://resnick.caltech.edu/people/yijian-zhou" style="font-weight: normal;">Resnick Sustainability Institute (RSI)</a>. I work with [Jean-Philippe Avouac](https://web.gps.caltech.edu/~avouac/) on [GMG projects](https://gmg.caltech.edu/).
 
 * * *
-## More about me:  
 
-### [Education](./education.html)  
-### [Publications](./publications.html)  
-### [Presentations](./presentations.html)  
-### [Software](./software.html)  
-### [CV]({{ site.cv_url }})
-
-* * *
 ## Research highlights
+
+[Explore my research and methods](./research.html)
 
 ### Why were all eight slip events missing from earthquake catalogs?
 After the 2023 earthquake doublet in Türkiye, we identified eight shallow fault slip events from satellite radar images. The ground deformation corresponded to magnitudes of 4.2 to 6.1. If these were ordinary earthquakes, how did we miss them?
 
 We found two earthquakes hidden in the mainshocks’ seismic waves. The other six slips were quiet, but two of them (A1 and A2) surprised us. We saw no clear high-frequency waves or local aftershocks, yet their stress drops were comparable to those of ordinary earthquakes.
 
-[![Map and satellite radar images of eight shallow slip events in Türkiye, with the timing of each event relative to the mainshocks below.](./figures/highlights/turkiye-slip.png)](./figures/highlights/turkiye-slip.png)
+<p><a href="./figures/highlights/turkiye-slip.png"><img src="./figures/previews/turkiye-slip.webp" width="1100" height="885" loading="lazy" alt="Map and satellite radar images of eight shallow slip events in Türkiye, with the timing of each event relative to the mainshocks below."></a></p>
 
 *Figure 1 from [Luo et al. (2025), AGU Advances](https://doi.org/10.1029/2024AV001457). Red marks the two earthquakes and blue marks the six aseismic events.*
 
@@ -40,9 +34,10 @@ On the Erkenek-Pütürge Fault in southeastern Türkiye, we found [quasi-repeate
 ### What triggers earthquakes in the Delaware Basin?
 We [tracked how clusters of small earthquakes moved](https://zenodo.org/records/21987467) through the basin. In the Reeves area, shallow seismicity declined without persistent migration. In the Culberson area, earthquakes slowly spread along deeper faults, suggesting that pressure from deep wastewater injection traveled into the crystalline basement.
 
-[![Delaware Basin maps and cross sections comparing 2017–2021 with 2022–2025. Deep seismicity spreads as shallow seismicity declines.](./figures/highlights/delaware-basin.png)](./figures/highlights/delaware-basin.png)
+<p><a href="./figures/highlights/delaware-basin.png"><img src="./figures/previews/delaware-basin.webp" width="1100" height="792" loading="lazy" alt="Delaware Basin maps and cross sections comparing 2017–2021 with 2022–2025. Deep seismicity spreads as shallow seismicity declines."></a></p>
 
 * * *
+
 ## News and Events
 
 **[2026.12] What if we didn't have to please editors and reviewers?**  

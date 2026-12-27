@@ -28,7 +28,7 @@ I developed this workflow to study induced earthquakes in the Delaware Basin. It
 [GitHub](https://github.com/YijianZhou/Cluster-Level-Seismicity-Characterization) · [Zenodo](https://zenodo.org/records/21987467)
 
 <p>
-  <a href="./figures/software/clustering.jpeg"><img src="./figures/software/clustering.jpeg" loading="lazy" alt="Delaware Basin earthquake clusters after DBSCAN denoising, HDBSCAN clustering, merging and manual refinement."></a>
+  <a href="./figures/software/clustering.jpeg"><img src="./figures/previews/clustering.webp" width="1100" height="1110" loading="lazy" alt="Delaware Basin earthquake clusters after DBSCAN denoising, HDBSCAN clustering, merging and manual refinement."></a>
 </p>
 
 [back](./)

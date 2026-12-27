@@ -17,7 +17,7 @@ Luo, H., **Y. Zhou**, Z. Zhao, T. Wang, H. Yue, X. Song, & R. Bürgmann (2025/12
 
 **Zhou, Y.** & A. Ghosh (2024/09). Abundant Repeating Earthquakes with Non-repeatable Ruptures on the Erkenek-Pütürge Fault (SE Turkey). *SCEC Annual Meeting*, Palm Springs, CA, USA  
 
-**Zhou, Y.**, H. Ding, A. Ghosh, & Z. Ge (2024/04, oral). Resolving Long-Term Seismicity of the East Anatolian Fault Zone (EAFZ) with a Novel Deep Learning Workflow. *SSA Annual Meeting*, Anchorage, AK, USA (Student presentation award, [see announcement](https://www.seismosoc.org/awards/student-awards/))  
+**Zhou, Y.**, H. Ding, A. Ghosh, & Z. Ge (2024/04, oral). Resolving Long-Term Seismicity of the East Anatolian Fault Zone (EAFZ) with a Novel Deep Learning Workflow. *SSA Annual Meeting*, Anchorage, AK, USA (Student presentation award, [2024 recipients](https://web.archive.org/web/20240919135227/https://www.seismosoc.org/news/2024-annual-meeting-student-presentation-awards-announced/))  
 
 **Zhou, Y.**, H. Ding, A. Ghosh, & Z. Ge (2023/12). Distinct Aftershock Patterns of the Dual Faults in the 2023 Kahramanmaraş (SE Türkiye) Earthquake Doublet Revealed by High-Resolution Seismic Catalogs. *AGU Fall Meeting*, San Francisco, CA, USA  
 
@@ -89,7 +89,7 @@ Luo, H., **Y. Zhou**, Z. Zhao, T. Wang, H. Yue, X. Song, & R. Bürgmann (2025/12
     Invited by PKU, Institute of Geophysics, CEA, and China Earthquake Network Center (CENC) (2023/06)
 
 ### 2022
-- **Seismological Characterization of the 2021 Yangbi Foreshock-Mainshock Sequence, Yunnan, China: More than a Triggered Cascade ([paper link](10.1029/2022JB024534))**  
+- **Seismological Characterization of the 2021 Yangbi Foreshock-Mainshock Sequence, Yunnan, China: More than a Triggered Cascade ([paper link](https://doi.org/10.1029/2022JB024534))**  
     Invited by Institute of Geophysics, China Earthquake Administration & Young Earth Scientists, Chinese National Commission, online (2022/08)  
     Vedio recording on [KouShare](https://www.koushare.com/video/videodetail/32234)  
 
