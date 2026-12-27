@@ -6,6 +6,19 @@
     {% seo %}
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
     <style>
+      .institution-logo {
+        float: right;
+        width: 112px;
+        margin: 2px 0 8px 16px;
+      }
+      .reverse-logo {
+        background: #253d70;
+        padding: 7px;
+        box-sizing: border-box;
+      }
+      @media (max-width: 520px) {
+        .institution-logo { display: block; float: none; margin: 0 0 10px; }
+      }
       @media screen and (max-height: 720px) {
         header, footer { position: static; }
       }

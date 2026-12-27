@@ -4,24 +4,29 @@ layout: default
 ## EDUCATION
 
 ### 2020/09-2024/09, Ph.D. (Earth & Planetary Sciences)  
+<img class="institution-logo" src="./figures/institutions/ucr.svg" alt="">
 University of California, Riverside  
 Advisor: Abhijit Ghosh  
 Dissertation: Connecting the Pre-, Co-, and Post-Seismic Fault Behavior with High-Resolution Seismic Catalog, Statistics, and Source Spectra Analysis [[PDF](https://escholarship.org/uc/item/5w82803g)]  
 
 ### 2017/09-2020/07, M.S. (Solid Earth Geophysics)  
+<img class="institution-logo" src="./figures/institutions/pku.png" alt="">
 Peking University, Beijing, China   
 Advisors: Shiyong Zhou & Han Yue  
 Thesis: Earthquake Detection Method and Fault Zone Imaging Based on Seismicity  
 
 ### 2013/09-2017/07, B.S. (Geophysics)  
+<img class="institution-logo" src="./figures/institutions/pku.png" alt="">
 Peking University, Beijing, China  
 Advisor: Shiyong Zhou  
 Thesis: Detection of Microseismicity in Xiaojiang Fault Zone, Yunnan, China  
 
 * * *
+
 ## WORKING EXPERIENCE  
 
 ### 2024/10-now, Postdoctoral Scholar Research Associate in Geology  
+<img class="institution-logo" src="./figures/institutions/caltech.png" alt="">
 California Institute of Technology  
 <a href="https://www.gps.caltech.edu/people/yijian-zhou" style="font-weight: normal;">Division of Geological and Planetary Sciences (GPS)</a>  
 <a href="https://resnick.caltech.edu/people/yijian-zhou" style="font-weight: normal;">Resnick Sustainability Institute (RSI)</a>  
@@ -29,21 +34,25 @@ Advisor: Jean-Philippe Avouac
 Projects: Observation, statistics, and physical modelling of induced seismicity  
 
 ### 2023/07-2023/09, Graduate Student Intern  
+<img class="institution-logo reverse-logo" src="./figures/institutions/llnl.png" alt="">
 Lawrence Livermore National Laboratory, Livermore, California  
 Advisors: Qingkai Kong & Arben Pitarka  
 Projects: Comparative studies on AI phase pickers  
 
 ### 2020/08-2021/08, Research Assistant  
+<img class="institution-logo reverse-logo" src="./figures/institutions/igp.png" alt="">
 Institute of Geophysics, CEA, Beijing, China  
 Collaborator: Lihua Fang  
 Projects: Seismic data processing and mentoring  
 
 ### 2018/06-2018/08, Research Visit  
+<img class="institution-logo" src="./figures/institutions/berkeley.svg" alt="">
 Berkeley Seismological Laboratory, UC Berkeley, California  
 Collaborators: Qingkai Kong & Richard Allen  
 Projects: Developing AI earthquake detection method  
 
 * * *
+
 ## AWARDS
 
 ### 2025  
@@ -84,6 +93,7 @@ Excellent Graduate Student Award (Peking University)
 Outstanding Field Work Award (Peking University)  
 
 * * *
+
 ## TEACHING EXPERIENCE  
 T.A., Undergraduate, Structural Geology (17 students), UCR Winter 2023  
 T.A., Undergraduate, Active Tectonics and Remote Sensing (4 students), UCR Spring 2022  
@@ -96,6 +106,7 @@ T.A., Undergraduate, Introduction of Earthquakes (500 students), PKU Spring 2018
 T.A., Undergraduate, Field Training on Seismology (20 students), PKU Summer 2017-2019  
 
 * * *
+
 ## MENTORING EXPERIENCE  
 I started mentoring students during my Ph.D. Students that I have provided hands-on supervision include:  
 Longtan Wang and Hongyang Ding from Peking University, Beijing, China  
@@ -103,6 +114,7 @@ Zhenyu Wang, Long Zhang, Rui Zhang, and Liping Fan from Institute of Geophysics,
 Jun Li from The Second Monitoring and Application Center, CEA, Xi'an, China  
 
 * * *
+
 ## FIELD EXPERIENCE  
 Sanbagawa Metamorphic Belt, "Workshop on Slow-to-Fast Earthquakes" field trip (2025/09)  
 San Andreas Fault & Owens Valley, "Ge 121b. Advanced Field Geology" field trip (Caltech) (2024/11)  
@@ -114,6 +126,7 @@ Jiuzhaigou aftershock monitoring, 100 short-period seismometers (2017/10 & 2018/
 Xiaojiang Fault Zone, 20 broad-band seismometers (2016/09)  
 
 * * *
+
 ## SERVICES  
 * I serve as an early career representative on the AGU Seismology section executive committee (2024-2026). 
 * I serve as a member of the Outstanding Emerging Presenters (OEP) Review Committee for the AGU Seismology Section (2027).
