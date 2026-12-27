@@ -56,41 +56,41 @@ Projects: Developing AI earthquake detection method
 ## AWARDS
 
 ### 2025  
-Outstanding Presentation in the Symposium of AI Seismology  
+Outstanding Presentation in the Symposium of AI Seismology ([symposium](https://www.ief.ac.cn/zhxw/info/2025/94690.html))  
 Outstanding Reviewer of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/59)  
 Outstanding Paper of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/59)  
 
 ### 2024  
-Chinese Government Award for Outstanding Self-financed Students Abroad  
-SSA Annual Meeting Student Presentation Award ([see announcenment](https://www.seismosoc.org/awards/student-awards/))  
-Dissertation Completion Fellowship Award (UC Riverside)  
+Chinese Government Award for Outstanding Self-financed Students Abroad ([program](https://sanfrancisco.china-consulate.gov.cn/lqyw/202409/t20240918_11492109.htm))  
+SSA Annual Meeting Student Presentation Award ([award details](https://www.seismosoc.org/awards/student-awards/))  
+Dissertation Completion Fellowship Award (UC Riverside) ([fellowship](https://graduate.ucr.edu/funding))  
 Outstanding Reviewer of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/51)  
-Outstanding Presentation in the Symposium of AI Seismology  
-SCEC Research Travel Award  
+Outstanding Presentation in the Symposium of AI Seismology ([symposium](https://www.ssoc.org.cn/Detail.html?contentId=423&id=19))  
+SCEC Research Travel Award ([recipients](https://www.scec.org/research-travel-awards/))  
 
 ### 2023  
-Roland Blanchard Fund Award (UC Riverside)  
+Roland Blanchard Fund Award (UC Riverside) ([award details](https://epsci.ucr.edu/scholarships-and-awards))  
 Outstanding Paper of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/39)  
-SCEC Research Travel Award  
+SCEC Research Travel Award ([recipients](https://www.scec.org/research-travel-awards/))  
 
 ### 2022  
-Shawn Biehler Distinguished Graduate Award (UC Riverside)  
+Shawn Biehler Distinguished Graduate Award (UC Riverside) ([award details](https://epsci.ucr.edu/scholarships-and-awards))  
 
 ### 2020  
 Outstanding Presentation (China Seismic Experimental Site Conference)  
-Outstanding Graduates (Peking University)  
+Outstanding Graduates (Peking University) ([nominees](https://sess.pku.edu.cn/info/1034/1444.htm))  
 
 ### 2019  
-TEIJIN Scholarship (Peking University)  
-Special Graduate Student Scholarship (Peking University)  
-Excellent Graduate Student Award (Peking University)  
+TEIJIN Scholarship (Peking University) ([nominees](https://www.chsi.com.cn/cedf/gszq/202001/20200117/1873713394.html))  
+Special Graduate Student Scholarship (Peking University) ([award notice](https://grs.pku.edu.cn/tzgg/50118yjsy323621.htm))  
+Excellent Graduate Student Award (Peking University) ([award criteria](https://xgb.pku.edu.cn/xsjl/bjdxjl/1063xuegb82371.htm))  
 
 ### 2018  
-National Scholarship (Peking University)  
-Excellent Graduate Student Award (Peking University)  
+National Scholarship (Peking University) ([program](https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/201210/t20121022_143547.html))  
+Excellent Graduate Student Award (Peking University) ([award list, p. 40](https://xgb.pku.edu.cn/docs/2018-12/20181205190435212278.pdf#page=40))  
 
 ### 2016  
-Outstanding Field Work Award (Peking University)  
+Outstanding Field Work Award (Peking University) ([award ceremony](https://sess2.pku.edu.cn/xsgz/jxzx/15dqykjkxxy232407.htm))  
 
 * * *
 
