@@ -21,17 +21,20 @@ Currently, I am a Postdoctoral Scholar Research Associate in Geology at Caltech,
 * * *
 ## Research highlights
 
-### Do repeating earthquakes always rupture the same patch?
-On the Erkenek-Pütürge Fault in southeastern Turkey, we found many earthquakes that looked like repeaters but started at slightly different locations. These [quasi-repeaters](https://doi.org/10.1029/2024GL114367) give us a closer look at how ruptures vary within a single sequence.
+### Can a fault slip quietly and still release as much stress as an earthquake?
+After the 2023 earthquake doublet in Türkiye, we identified [two silent slip events](https://doi.org/10.1029/2024AV001457) with stress drops of about 4–6 MPa. That's comparable to many ordinary earthquakes, even though we saw no clear high-frequency seismic waves from either event.
 
-<p style="text-align: center">
-  <a href="./figures/software/quasi-repeater.png"><img src="./figures/software/quasi-repeater.png" width="280" loading="lazy" alt="Waveform similarity and differences in seismic arrival times for sequences with and without quasi-repeaters."></a>
-</p>
+[![Stress drop versus seismic moment. The two silent events, A1 and A2, fall among ordinary earthquakes and well above typical slow slip events.](./figures/highlights/stress-drop.png)](./figures/highlights/stress-drop.png)
 
-### How can we train an AI picker without hand-labeled data?
-With [AI-PAL](https://doi.org/10.1029/2025JB031294), we use a set of rules to identify seismic waves in local recordings. Those examples teach an AI model to recognize wave arrivals in the same region.
+### How much do repeating earthquakes repeat?
+On the Erkenek-Pütürge Fault in southeastern Türkiye, we found [quasi-repeaters](https://doi.org/10.1029/2024GL114367) in 30 of 43 repeating earthquake sequences. Our observations suggest that sometimes the whole patch of the fault ruptures, and sometimes only part of it does.
 
-[![AI-PAL workflow from local seismograms to training examples and an earthquake catalog.](./figures/software/ai-pal.png)](./figures/software/ai-pal.png)
+[![Detection workflow and rupture sketches comparing simple repeater sequences with complex sequences containing quasi-repeaters.](./figures/highlights/rupture-patches.png)](./figures/highlights/rupture-patches.png)
+
+### What triggers earthquakes in the Delaware Basin?
+We [tracked how clusters of small earthquakes moved](https://zenodo.org/records/21987467) through the basin. In the Reeves area, shallow seismicity declined without persistent migration. In the Culberson area, earthquakes slowly spread along deeper faults, suggesting that pressure from deep wastewater injection traveled into the crystalline basement.
+
+[![Delaware Basin maps and cross sections comparing 2017–2021 with 2022–2025. Deep seismicity spreads as shallow seismicity declines.](./figures/highlights/delaware-basin.png)](./figures/highlights/delaware-basin.png)
 
 * * *
 ## News and Events
