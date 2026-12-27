@@ -21,10 +21,14 @@ Currently, I am a Postdoctoral Scholar Research Associate in Geology at Caltech,
 * * *
 ## Research highlights
 
-### Can a fault slip quietly and still release as much stress as an earthquake?
-After the 2023 earthquake doublet in Türkiye, we identified [two silent slip events](https://doi.org/10.1029/2024AV001457) with stress drops of about 4–6 MPa. That's comparable to many ordinary earthquakes, even though we saw no clear high-frequency seismic waves from either event.
+### Why were all eight slip events missing from earthquake catalogs?
+After the 2023 earthquake doublet in Türkiye, we identified eight shallow fault slip events from satellite radar images. The ground deformation corresponded to magnitudes of 4.2 to 6.1. If these were ordinary earthquakes, how did we miss them?
 
-[![Stress drop versus seismic moment. The two silent events, A1 and A2, fall among ordinary earthquakes and well above typical slow slip events.](./figures/highlights/stress-drop.png)](./figures/highlights/stress-drop.png)
+We found two earthquakes hidden in the mainshocks’ seismic waves. The other six slips were quiet, but two of them (A1 and A2) surprised us. We saw no clear high-frequency waves or local aftershocks, yet their stress drops were comparable to those of ordinary earthquakes.
+
+[![Map and satellite radar images of eight shallow slip events in Türkiye, with the timing of each event relative to the mainshocks below.](./figures/highlights/turkiye-slip.png)](./figures/highlights/turkiye-slip.png)
+
+*Figure 1 from [Luo et al. (2025), AGU Advances](https://doi.org/10.1029/2024AV001457). Red marks the two earthquakes and blue marks the six aseismic events.*
 
 ### How much do repeating earthquakes repeat?
 On the Erkenek-Pütürge Fault in southeastern Türkiye, we found [quasi-repeaters](https://doi.org/10.1029/2024GL114367) in 30 of 43 repeating earthquake sequences. Our observations suggest that sometimes the whole patch of the fault ruptures, and sometimes only part of it does.
