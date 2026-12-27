@@ -56,41 +56,43 @@ Projects: Developing AI earthquake detection method
 ## AWARDS
 
 ### 2025  
-Outstanding Presentation in the Symposium of AI Seismology ([symposium](https://www.ief.ac.cn/zhxw/info/2025/94690.html))  
-Outstanding Reviewer of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/59)  
-Outstanding Paper of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/59)  
+Outstanding Presentation in the Symposium of AI Seismology ([symposium](https://www.ief.ac.cn/zhxw/info/2025/94690.html) · [certificate](./certificates/ai-seismology-2025.pdf))  
+Outstanding Reviewer of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/59) ([certificate](./certificates/eqs-reviewer-2025.pdf))  
+Outstanding Paper of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/59) ([certificate](./certificates/eqs-paper-2025.pdf))  
 
 ### 2024  
 Chinese Government Award for Outstanding Self-financed Students Abroad ([program](https://sanfrancisco.china-consulate.gov.cn/lqyw/202409/t20240918_11492109.htm))  
-SSA Annual Meeting Student Presentation Award ([award details](https://www.seismosoc.org/awards/student-awards/))  
-Dissertation Completion Fellowship Award (UC Riverside) ([fellowship](https://graduate.ucr.edu/funding))  
-Outstanding Reviewer of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/51)  
+SSA Annual Meeting Student Presentation Award ([2024 recipients](https://web.archive.org/web/20240919135227/https://www.seismosoc.org/news/2024-annual-meeting-student-presentation-awards-announced/))  
+Dissertation Completion Fellowship Award (UC Riverside) ([fellowship](https://graduate.ucr.edu/funding) · [award letter excerpt](./certificates/ucr-dcfa-2024.pdf))  
+Outstanding Reviewer of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/51) ([certificate](./certificates/eqs-reviewer-2024.pdf))  
+Outstanding Paper of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/51) ([certificate](./certificates/eqs-paper-2024.pdf))  
+Bridging the Gap Award (UC Riverside, SSA Annual Meeting) ([award letter excerpt](./certificates/ucr-gap-2024.pdf))  
 Outstanding Presentation in the Symposium of AI Seismology ([symposium](https://www.ssoc.org.cn/Detail.html?contentId=423&id=19))  
 SCEC Research Travel Award ([recipients](https://www.scec.org/research-travel-awards/))  
 
 ### 2023  
-Roland Blanchard Fund Award (UC Riverside) ([award details](https://epsci.ucr.edu/scholarships-and-awards))  
-Outstanding Paper of the Year [*Earthquake Science*](https://www.equsci.org.cn/news/39)  
+Roland Blanchard Fund Award (UC Riverside) ([award details](https://epsci.ucr.edu/scholarships-and-awards) · [award letter excerpt](./certificates/ucr-blanchard-2023.pdf))  
 SCEC Research Travel Award ([recipients](https://www.scec.org/research-travel-awards/))  
 
 ### 2022  
-Shawn Biehler Distinguished Graduate Award (UC Riverside) ([award details](https://epsci.ucr.edu/scholarships-and-awards))  
+Bridging the Gap Award (UC Riverside, AGU Fall Meeting) ([award letter excerpt](./certificates/ucr-gap-2022.pdf))  
+Shawn Biehler Distinguished Graduate Award (UC Riverside) ([award details](https://epsci.ucr.edu/scholarships-and-awards) · [award letter excerpt](./certificates/ucr-biehler-2022.pdf))  
 
 ### 2020  
-Outstanding Presentation (China Seismic Experimental Site Conference)  
-Outstanding Graduates (Peking University) ([nominees](https://sess.pku.edu.cn/info/1034/1444.htm))  
+Outstanding Presentation (China Seismic Experimental Site Conference) ([certificate](./certificates/cses-2020.pdf))  
+Excellent Graduate (Peking University) ([2020 recipients](https://sess.pku.edu.cn/info/1034/1444.htm#:~:text=%E5%91%A8%E4%B8%80%E5%89%91) · [certificate](./certificates/pku-graduate-2020.pdf))  
 
 ### 2019  
-TEIJIN Scholarship (Peking University) ([nominees](https://www.chsi.com.cn/cedf/gszq/202001/20200117/1873713394.html))  
-Special Graduate Student Scholarship (Peking University) ([award notice](https://grs.pku.edu.cn/tzgg/50118yjsy323621.htm))  
-Excellent Graduate Student Award (Peking University) ([award criteria](https://xgb.pku.edu.cn/xsjl/bjdxjl/1063xuegb82371.htm))  
+TEIJIN Scholarship (Peking University) ([nominees](https://www.chsi.com.cn/cedf/gszq/202001/20200117/1873713394.html) · [certificate](./certificates/pku-teijin-2019.pdf))  
+Special Graduate Student Scholarship (Peking University) ([award notice](https://grs.pku.edu.cn/tzgg/50118yjsy323621.htm) · [certificate](./certificates/pku-special-2019.pdf))  
+Merit Student Pacesetter (Peking University) ([award criteria](https://xgb.pku.edu.cn/xsjl/bjdxjl/1063xuegb82371.htm) · [certificate](./certificates/pku-pacesetter-2019.pdf))  
 
 ### 2018  
-National Scholarship (Peking University) ([program](https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/201210/t20121022_143547.html))  
-Excellent Graduate Student Award (Peking University) ([award list, p. 40](https://xgb.pku.edu.cn/docs/2018-12/20181205190435212278.pdf#page=40))  
+**National Scholarship** for master’s students, Peking University, China ([2018 PKU announcement](https://www.pkuef.org/info/1020/3098.htm) · [program](https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/201210/t20121022_143547.html) · [certificate](./certificates/pku-national-2018.pdf))  
+Merit Student (Peking University) ([award list, p. 40](https://xgb.pku.edu.cn/docs/2018-12/20181205190435212278.pdf#page=40) · [certificate](./certificates/pku-merit-2018.pdf))  
 
 ### 2016  
-Outstanding Field Work Award (Peking University) ([award ceremony](https://sess2.pku.edu.cn/xsgz/jxzx/15dqykjkxxy232407.htm))  
+Excellence in Field Excursion Report Award (Peking University) ([award ceremony](https://sess2.pku.edu.cn/xsgz/jxzx/15dqykjkxxy232407.htm) · [certificate](./certificates/pku-field-2016.pdf))  
 
 * * *
 
@@ -130,6 +132,7 @@ Xiaojiang Fault Zone, 20 broad-band seismometers (2016/09)
 ## SERVICES  
 * I serve as an early career representative on the AGU Seismology section executive committee (2024-2026). 
 * I serve as a member of the Outstanding Emerging Presenters (OEP) Review Committee for the AGU Seismology Section (2027).
+* I serve on the Committee on Artificial Intelligence in Seismology of the Seismological Society of China (2022–2026 and 2026–2030).
 * I serve as an organizer for the Hewett Club Speaker Series of the EPS department, UCR (2022-2023).
 * I serve as volunteer in the Education Outreach Program (GEOP) of the EPS department, UCR, including ShakeOut in UCR campus and “Night of Art and Innovation” (2021-2022), “Classroom presentation on Earthquakes” in Camino Real elementary school (2022)
 * I serve as judge for Outstanding Student Presentation Awards (OSPA) of AGU Fall Meeting (2021 & 2023-2025)
