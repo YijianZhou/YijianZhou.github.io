@@ -73,7 +73,7 @@ Outstanding Presentation in the Symposium of AI Seismology ([symposium](https://
 SCEC Research Travel Award ([recipients](https://www.scec.org/research-travel-awards/))  
 
 ### 2023  
-Chinese Government Award for Outstanding Self-Financed Students Abroad ([competitive selection process](https://no.china-embassy.gov.cn/chn/zngx_0/jyjl_134113/tzgg/202509/t20250905_11703520.htm) · [certificate issued July 2024](./certificates/outstanding-self-financed-2023.pdf))  
+Chinese Government Award for Outstanding Self-Financed Students Abroad ([award details](https://losangeles.china-consulate.gov.cn/zlsxx/jhjwz/201905/t20190507_5520836.htm) · [certificate issued July 2024](./certificates/outstanding-self-financed-2023.pdf))  
 Roland Blanchard Fund Award (UC Riverside) ([award details](https://epsci.ucr.edu/scholarships-and-awards) · [award letter excerpt](./certificates/ucr-blanchard-2023.pdf))  
 SCEC Research Travel Award ([recipients](https://www.scec.org/research-travel-awards/))  
 
