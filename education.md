@@ -73,7 +73,7 @@ Outstanding Presentation in the Symposium of AI Seismology ([symposium](https://
 SCEC Research Travel Award ([recipients](https://www.scec.org/research-travel-awards/))  
 
 ### 2023  
-Chinese Government Award for Outstanding Self-Financed Students Abroad ([certificate issued July 2024](./certificates/outstanding-self-financed-2023.pdf))  
+Chinese Government Award for Outstanding Self-Financed Students Abroad ([competitive selection process](https://no.china-embassy.gov.cn/chn/zngx_0/jyjl_134113/tzgg/202509/t20250905_11703520.htm) · [certificate issued July 2024](./certificates/outstanding-self-financed-2023.pdf))  
 Roland Blanchard Fund Award (UC Riverside) ([award details](https://epsci.ucr.edu/scholarships-and-awards) · [award letter excerpt](./certificates/ucr-blanchard-2023.pdf))  
 SCEC Research Travel Award ([recipients](https://www.scec.org/research-travel-awards/))  
 
@@ -91,7 +91,7 @@ Special Graduate Student Scholarship (Peking University) ([award notice](https:/
 Merit Student Pacesetter (Peking University) ([award criteria](https://xgb.pku.edu.cn/xsjl/bjdxjl/1063xuegb82371.htm) · [certificate](./certificates/pku-pacesetter-2019.pdf))  
 
 ### 2018  
-**National Scholarship** for master’s students, Peking University, China ([2018 PKU announcement](https://www.pkuef.org/info/1020/3098.htm) · [program](https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/201210/t20121022_143547.html) · [certificate](./certificates/pku-national-2018.pdf))  
+National Scholarship for master’s students, Peking University, China ([2018 PKU announcement](https://www.pkuef.org/info/1020/3098.htm) · [program](https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1779/201210/t20121022_143547.html) · [certificate](./certificates/pku-national-2018.pdf))  
 Merit Student (Peking University) ([award list, p. 40](https://xgb.pku.edu.cn/docs/2018-12/20181205190435212278.pdf#page=40) · [certificate](./certificates/pku-merit-2018.pdf))  
 
 ### 2016  
