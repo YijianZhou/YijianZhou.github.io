@@ -40,7 +40,7 @@ Advisors: Qingkai Kong & Arben Pitarka
 Projects: Comparative studies on AI phase pickers  
 
 ### 2020/08-2021/08, Research Assistant  
-<img class="institution-logo reverse-logo" src="./figures/institutions/igp.png" alt="">
+<span class="institution-logo igp-logo"><img class="reverse-logo" src="./figures/institutions/igp.png" alt=""></span>
 Institute of Geophysics, CEA, Beijing, China  
 Collaborator: Lihua Fang  
 Projects: Seismic data processing and mentoring  

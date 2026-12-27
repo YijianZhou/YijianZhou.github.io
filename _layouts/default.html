@@ -11,11 +11,15 @@
         width: 112px;
         margin: 2px 0 8px 16px;
       }
+      /* The original transparent wordmarks have white lettering. */
       .reverse-logo {
-        background: #253d70;
-        padding: 7px;
-        box-sizing: border-box;
+        filter: brightness(0) saturate(100%) invert(17%) sepia(51%) saturate(1730%) hue-rotate(183deg) contrast(115%);
       }
+      /* Keep the IGP seal in its original colors, darken only the text. */
+      .igp-logo {
+        background: url("{{ '/figures/institutions/igp.png' | relative_url }}") left top / 100% auto no-repeat;
+      }
+      .igp-logo img { display: block; width: 100%; clip-path: inset(0 0 0 20%); }
       @media (max-width: 520px) {
         .institution-logo { display: block; float: none; margin: 0 0 10px; }
       }
