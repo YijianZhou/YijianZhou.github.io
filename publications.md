@@ -1,6 +1,13 @@
 ---
 layout: default
 ---
+### RESEARCH FIELDS & REPRESENTATIVE WORKS
+
+<div class="research-timeline">
+{% include_relative figures/research-fields.svg %}
+</div>
+
+* * *
 ### SELECTED PUBLICATIONS  
 
 Wang, B., B. Wu<sup>`*`</sup>, & **Y. Zhou**<sup>`*`</sup> (2026). Reinterpreting the Recurrence Time–Moment Relation of Global Repeating Earthquakes: A Scattered Data Cloud Bounded by Crack-model Physics. *Journal of Geophysical Research: Solid Earth*; 131(7). doi: [10.1029/2025JB033433](https://doi.org/10.1029/2025JB033433)  
@@ -42,17 +49,5 @@ Lu, W., **Y. Zhou**, Z. Zhao, H. Yue<sup>`*`</sup>, & S. Zhou (2021). Aftershock
 Yue, H.<sup>`*`</sup>, **Y. Zhou**, S. Zhou, Y. Huang, M. Li, L. Zhou, & Z. Liu (2018). The 2017 Jiuzhaigou Earthquake Aftershock‐Monitoring Experimental Network: Network Design and Signal Enhancement Algorithm. *Seismological Research Letters*; 89(5): 1671–1679. doi: [10.1785/0220180046](https://doi.org/10.1785/0220180046)  
 
 **Zhou, Y.**, S. Zhou<sup>`*`</sup>, & J. Zhuang (2018). A Test on Methods for M<sub>C</sub> Estimation based on Earthquake Catalog, *Earth and Planetary Physics*, 2, 150-162. doi: [10.26464/epp2018015](https://doi.org/10.26464/epp2018015)  
-
-* * *
-### SUBMITTED & UNDER REVIEW
-
-
-
-* * *
-#### Cumulative count of selected publications
-![Cumulative count of selected publications](/figures/paper_count_2025.jpg)  
-**1. Lead-author works**: first-author or corresponding-author SCI papers  
-**2. Collaborative / Rapid**: second or third-author SCI and first- or corresponding-author Non-SCI papers  
-**3. Representative works**: my personal picks, not necessarily Nature / Science  
 
 [back](./)
