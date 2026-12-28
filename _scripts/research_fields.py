@@ -26,7 +26,7 @@ FIELDS = [
     ("Earthquake triggering mechanism", "#a25218", [
         ("Yangbi foreshock triggering", "10.1029/2022JB024534"),
         ("Aftershock migration in Türkiye", "10.1016/j.eqs.2023.06.002"),
-        ("Delaware Basin triggering", None),
+        ("Delaware Basin (preprint)", "10.22541/essoar.15015017/v1"),
     ]),
 ]
 
@@ -54,15 +54,10 @@ def draw():
         rows.append(f'<text x="0" y="{y}" fill="{color}" font-size="17" font-weight="bold">{escape(field)}</text>')
         y += 26
         rows.append(f'<path d="M49 {y-5} v{27*(len(works)-1)}" stroke="{color}" stroke-opacity=".45" stroke-width="1.5"/>')
-        for label, doi in sorted(works, key=lambda work: papers[work[1]][0] if work[1] else "9999"):
-            if doi:
-                year, credit, title = papers[doi]
-                href = f"https://doi.org/{doi}"
-            else:
-                # The manuscript has no public DOI. Link to the research summary.
-                year, credit, title = "", "Under review", label
-                href = "./research-triggering.html#delaware-basin"
-            tooltip = f"{credit} ({year}). {title}" if year else f"{title} ({credit})"
+        for label, doi in sorted(works, key=lambda work: papers[work[1]][0]):
+            year, credit, title = papers[doi]
+            href = f"https://doi.org/{doi}"
+            tooltip = f"{credit} ({year}). {title}"
             rows.extend([
                 f'<a href="{href}" transform="translate(0 {y})">',
                 f'<title>{escape(tooltip)}</title>',

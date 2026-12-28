@@ -21,7 +21,7 @@ Did one earthquake trigger the next at Yangbi? Three major foreshocks preceded t
 
 <p><a href="./figures/highlights/delaware-basin.png"><img src="./figures/previews/delaware-basin.webp" width="1100" height="792" loading="lazy" alt="Maps and cross sections of the Delaware Basin showing declining shallow seismicity near Reeves and expanding deep seismicity near Culberson."></a></p>
 
-*Zhou et al., under review*
+*[Zhou et al. (2026), preprint](https://doi.org/10.22541/essoar.15015017/v1) — under review at JGR: Solid Earth.*
 
 What triggered earthquakes in the Delaware Basin? In West Texas and southeastern New Mexico, we measured how earthquakes clustered in short bursts and tracked how each cluster spread over time.
 

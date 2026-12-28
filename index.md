@@ -44,14 +44,17 @@ We tracked how clusters of small earthquakes moved through the basin. In the Ree
 
 <p><a href="./figures/highlights/delaware-basin.png"><img src="./figures/previews/delaware-basin.webp" width="1100" height="792" loading="lazy" alt="Delaware Basin maps and cross sections comparing 2017–2021 with 2022–2025. Deep seismicity spreads as shallow seismicity declines."></a></p>
 
-[More about induced seismicity](./research-triggering.html#delaware-basin) · [Code](https://github.com/YijianZhou/Cluster-Level-Seismicity-Characterization) · [Zenodo](https://zenodo.org/records/21987467)
+[More about induced seismicity](./research-triggering.html#delaware-basin) · [Preprint](https://doi.org/10.22541/essoar.15015017/v1) · [Code](https://github.com/YijianZhou/Cluster-Level-Seismicity-Characterization) · [Zenodo](https://zenodo.org/records/21987467)
 
 * * *
 
 ## News and Events
 
+**[2026.12] Our Delaware Basin preprint is online!**<br>
+What can small earthquakes tell us about what's triggering them? We looked at how they occur in bursts and migrate through the Delaware Basin, one cluster at a time. Here's the [preprint](https://doi.org/10.22541/essoar.15015017/v1) if you're curious :)
+
 **[2026.12] What if we didn't have to please editors and reviewers?**  
-I did a little daydreaming about what academia could look like with AI agents :) Here's my new article on my personal WeChat account (in Chinese), [站在 AI Agent 元年的末尾，设想一个学术理想国](https://mp.weixin.qq.com/s/24wSBgEnAt_09ikxgWg9ow)  
+I did a little daydreaming about what academia could look like with AI agents :) I first posted [站在 AI Agent 元年的末尾，设想一个学术理想国](https://mp.weixin.qq.com/s/24wSBgEnAt_09ikxgWg9ow) on WeChat. Now there's an English version on Substack too! [I Wouldn’t Submit My Best Paper to the Journal I Want to Build](https://yijianzhou412677.substack.com/p/i-wouldnt-submit-my-best-paper-to)
 
 **[2026.12] AGU in San Francisco!**  
 From SCEC in Palm Springs in September to AGU in December, I've been talking about how we can get an earthquake catalog out in near real time for the Southern California Seismic Network (SCSN).  

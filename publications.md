@@ -10,6 +10,12 @@ title: Publications
 
 * * *
 
+### PREPRINTS
+
+**Zhou, Y.**, K. Sirorattanakul, Z. Fang, J. An, J. Nunn, & J.-P. Avouac (2026). Inferring Induced Seismicity Triggering Mechanisms in the Delaware Basin from Cluster-Level Burstiness and Migration. *ESS Open Archive*. Under review at *Journal of Geophysical Research: Solid Earth*. [Preprint](https://doi.org/10.22541/essoar.15015017/v1) · [BibTeX](./citations/essoar.15015017-v1.bib)
+
+* * *
+
 ### SELECTED PUBLICATIONS
 
 [Full publication list on Google Scholar]({{ site.scholar_url }})

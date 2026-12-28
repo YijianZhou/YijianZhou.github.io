@@ -104,12 +104,12 @@
 <text x="65" fill="#176496">Aftershock migration in Türkiye</text>
 <text x="419" text-anchor="end" fill="#505960">Ding et al.</text>
 </a>
-<a href="./research-triggering.html#delaware-basin" transform="translate(0 487)">
-<title>Delaware Basin triggering (Under review)</title>
+<a href="https://doi.org/10.22541/essoar.15015017/v1" transform="translate(0 487)">
+<title>Zhou et al. (2026). Inferring Induced Seismicity Triggering Mechanisms in the Delaware Basin from Cluster-Level Burstiness and Migration</title>
 <rect y="-18" width="420" height="27" fill="transparent"/>
-<text y="0"></text>
+<text y="0">2026</text>
 <circle cx="49" cy="-5" r="4.5" fill="#a25218"/>
-<text x="65" fill="#176496">Delaware Basin triggering</text>
-<text x="419" text-anchor="end" fill="#505960">Under review</text>
+<text x="65" fill="#176496">Delaware Basin (preprint)</text>
+<text x="419" text-anchor="end" fill="#505960">Zhou et al.</text>
 </a>
 </svg>

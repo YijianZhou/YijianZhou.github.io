@@ -25,7 +25,7 @@ Quasi-repeater detects repeating and quasi-repeating earthquakes. We used it to 
 
 ### Cluster-Level Seismicity Characterization
 I developed this workflow to study induced earthquakes in the Delaware Basin. It groups earthquakes into clusters, measures how activity occurs in bursts, and tracks how seismicity migrates through each cluster.  
-[GitHub](https://github.com/YijianZhou/Cluster-Level-Seismicity-Characterization) · [Zenodo](https://zenodo.org/records/21987467)
+[GitHub](https://github.com/YijianZhou/Cluster-Level-Seismicity-Characterization) · [Zenodo](https://zenodo.org/records/21987467) · [Preprint](https://doi.org/10.22541/essoar.15015017/v1)
 
 <p>
   <a href="./figures/software/clustering.jpeg"><img src="./figures/previews/clustering.webp" width="1100" height="1110" loading="lazy" alt="Delaware Basin earthquake clusters after DBSCAN denoising, HDBSCAN clustering, merging and manual refinement."></a>
