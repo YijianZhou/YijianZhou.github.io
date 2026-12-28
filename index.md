@@ -5,11 +5,13 @@ layout: default
 
 I am an observational seismologist interested in earthquake physics, fault zone processes, and slow-to-fast earthquakes. I use high-resolution earthquake catalogs, statistics, and physical models to study how faults slip and what triggers natural and induced earthquakes.
 
+Currently, I am a Postdoctoral Scholar Research Associate in Geology at Caltech, affiliated with the <a href="https://www.gps.caltech.edu/people/yijian-zhou" style="font-weight: normal;">Division of Geological and Planetary Sciences (GPS)</a> and the <a href="https://resnick.caltech.edu/people/yijian-zhou" style="font-weight: normal;">Resnick Sustainability Institute (RSI)</a>. I work with [Jean-Philippe Avouac](https://web.gps.caltech.edu/~avouac/) on [GMG projects](https://gmg.caltech.edu/).
+
 <p><a href="./figures/research-overview.png"><img src="./figures/previews/research-overview.webp" width="1100" height="550" alt="Research overview showing how regional seismic networks and AI phase picking reveal small earthquakes and map fault structure, from slow slip and repeating earthquakes to induced seismicity."></a></p>
 
-I also develop [open-source software](./software.html) for earthquake detection and cataloging. Lately, I've been working on bringing AI phase picking into real-time earthquake monitoring in Southern California. You can follow my research on [Twitter](https://twitter.com/yijian_zhou), [Bluesky](https://bsky.app/profile/yijianzhou.bsky.social), [ResearchGate](https://www.researchgate.net/profile/Yijian-Zhou-3), and [Google Scholar](https://scholar.google.com/citations?user=JgxHkKgAAAAJ&hl=en).
+*I use recordings from large seismic networks to locate small earthquakes. Together, they trace the faults where slip occurs and reveal how seismicity spreads over time.*
 
-Currently, I am a Postdoctoral Scholar Research Associate in Geology at Caltech, affiliated with the <a href="https://www.gps.caltech.edu/people/yijian-zhou" style="font-weight: normal;">Division of Geological and Planetary Sciences (GPS)</a> and the <a href="https://resnick.caltech.edu/people/yijian-zhou" style="font-weight: normal;">Resnick Sustainability Institute (RSI)</a>. I work with [Jean-Philippe Avouac](https://web.gps.caltech.edu/~avouac/) on [GMG projects](https://gmg.caltech.edu/).
+I also develop [open-source software](./software.html) for earthquake detection and cataloging. Lately, I've been working on bringing AI phase picking into real-time earthquake monitoring in Southern California. You can follow my research on [Twitter](https://twitter.com/yijian_zhou), [Bluesky](https://bsky.app/profile/yijianzhou.bsky.social), [ResearchGate](https://www.researchgate.net/profile/Yijian-Zhou-3), and [Google Scholar](https://scholar.google.com/citations?user=JgxHkKgAAAAJ&hl=en).
 
 * * *
 

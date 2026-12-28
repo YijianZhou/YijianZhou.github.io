@@ -1,6 +1,81 @@
 ---
 layout: default
+title: Presentations
 ---
+## INVITED TALKS
+
+### 2026  
+- **Causal Mechanisms of Induced Earthquakes in the Delaware Basin Revealed by Microseismicity Burstiness and Migration at Cluster-Level**  
+    Invited by University of Southern California, Lithospheric Deformation Seminar, CA, USA (2026/11)  
+
+- **Causal Mechanisms of Induced Earthquakes in the Delaware Basin Revealed by Cluster-Level Microseismicity Characterization**  
+    Invited by UC Berkeley, BSL Seminar, CA, USA (2026/10)  
+
+- **Toward an AI-Enhanced Near-Real-Time Earthquake Cataloging System for the Southern California Seismic Network**  
+    Invited by Workshop for Large Earthquake Scientific Response, USGS-Caltech, USA (2026/10)  
+    & ANSS Seminar Series, online (2026/08) · [Video](https://www.youtube.com/watch?v=ME5cZfKUcLk&list=PLlWy4gPCl4ltY0dSl3xRWLNUW1WN4nOpt&index=1)  
+
+- **Special Seismic and Aseismic Slip Events Observed Along the East Anatolian Fault Zone (EAFZ)**  
+    Invited by School of Earth Sciences and Engineering, Nanjing University, China (2026/02)  
+
+### 2025  
+- **AI-PAL: Self-Supervised AI Phase Picking via Rule-based Algorithm for Generalized Earthquake Detection**  
+    [Keynote speaker](https://sites.google.com/view/slow2fast-earthquake-workshop/2025/plenary-sessions-2025?authuser=0) of the International Joint Workshop on Slow-to-Fast Earthquakes 2025, Kochi city, Japan (2025/09)  
+    & International Symposium on 1975 Haicheng Earthquakes, Shenyang, China (2025/07)  
+    
+- **Special Seismic and Aseismic Slip Events Observed Along the East Anatolian Fault Zone (EAFZ)**  
+    Invited by Earthquake Research Institute, the University of Tokyo, Japan (2025/09)  
+    & the Institute of Geology, CEA, Beijing, China (2025/07)
+
+- **How Not to be Fooled by Seismicity Depth Distribution: Lessons from the 2023 Kahramanmaraş (SE Turkey) aftershock sequence**  
+    Invited by the 6th Symposium of AI in Seismology, Enshi, Hubei, China (2025/07)
+
+### 2024  
+- **Abundant Non-Repeating Earthquakes Occurring Within Repeater Sequences on the Erkenek-Pütürge Fault (SE Turkey)**  
+    Invited by University of Southern California, Lithosphere Dynamics Seminar, CA, USA (2024/10)  
+    
+- **Localized for Generalized: a Novel Deep Learning Workflow for Constructing Long-Term Seismic Catalogs**  
+    Invited by Southern University of Science and Technology, Shenzhen, China (2024/07)  
+    & the Institute of Geophysics, CEA, Beijing, China (2024/07)  
+
+- **Resolving Long-Term Seismicity of the East Anatolian Fault Zone (EAFZ) with a Novel Deep Learning Workflow**  
+    Invited by Caltech Brownbag Seminar, CA, USA (2024/05)  
+
+### 2023  
+- **Seismological Characterization of Large Earthquakes and Fault Zones: on the 2023 Türkiye & 2008-2019 Ridgecrest-Coso**  
+    Invited by PKU, Institute of Geophysics, CEA, and China Earthquake Network Center (CENC) (2023/06)
+
+### 2022
+- **Seismological Characterization of the 2021 Yangbi Foreshock-Mainshock Sequence, Yunnan, China: More than a Triggered Cascade ([paper link](https://doi.org/10.1029/2022JB024534))**  
+    Invited by Institute of Geophysics, China Earthquake Administration & Young Earth Scientists, Chinese National Commission, online (2022/08) · [Video](https://www.koushare.com/video/videodetail/32234)  
+
+- **Online training on [PALM](https://doi.org/10.1785/0220210111)**  
+    Invited by University of Science and Technology of China, online (2022/08) · [Video](https://www.koushare.com/video/videodetail/31656)
+
+### 2021
+- **Online training on [PALM](https://doi.org/10.1785/0220210111)**  
+    Invited by Institute of Geophysics, China Earthquake Administration & Young Earth Scientists, Chinese National Commission, online (2021/10) · [Video](https://www.koushare.com/lives/room/549779)  
+
+- **Early Aftershock Catalog of the 2019 Ridgecrest, California Earthquake: Application of AI-based Detection and Location Architecture**  
+    Invited at the 2nd Symposium of AI in Seismology, Ocean University of China, Qingdao, China (2021/05)  
+
+### 2020
+- **Review of AI applications in earth science**  
+    Invited at the 1st Asia-Pacific Geophysics Student Conference: Bridging the Gap between Exploration and Solid-Earth Geophysics, online (2020/09)  
+
+### 2019
+- **Hybrid earthquake detection and phase picking algorithm using convolutional and recurrent neural networks ([paper link](https://doi.org/10.1785/0220180319))**  
+    Invited by Institute of Geophysics, CEA, Beijing, China (2019/10)  
+    & the 1st Symposium of AI in Seismology, Ocean University of China, Qingdao, China (2019/07)  
+
+### 2018
+- **AI-based earthquake detection and phase picking**  
+    Invited by Institute of Geophysics, CEA, Beijing, China (2018/10)  
+    & The Second Monitoring and Application Center, CEA, Xi'an, China (2018/09)  
+    & Peking University, Beijing, China (2018/04)  
+
+* * *
+
 ## SELECTED PRESENTATIONS  
 
 **Zhou, Y.**, T. Ryan, G. Tepp, R. Bhadha, E. Yu, Z. Ross, Z. Zhan, & A. Husker (2026/09 & 12). Toward an AI-Enhanced Near-Real-Time Earthquake Cataloging System for the Southern California Seismic Network. *SCEC Annual Meeting*, Palm Springs, CA, USA; *AGU Fall Meeting*, San Francisco, CA, USA  
@@ -42,82 +117,5 @@ Luo, H., **Y. Zhou**, Z. Zhao, T. Wang, H. Yue, X. Song, & R. Bürgmann (2025/12
 **Zhou, Y.**, H. Yue, & S. Zhou (2018/05, oral). The detection and phase picking for seismic signal with convolutional and recurrent neural network. *4th International Conference on Continental Earthquakes*, Chengdu, China  
 
 **Zhou, Y.**, Y. Huang, H. Yue, S. Zhou, S. An, & N. Yun (2017/12). CONEDEP: COnvolutional Neural network-based Earthquake DEtection and Phase Picking. *AGU Fall Meeting*, New Orleans, LA, USA  
-
-* * *
-## INVITED TALKS
-
-### 2026  
-- **Causal Mechanisms of Induced Earthquakes in the Delaware Basin Revealed by Microseismicity Burstiness and Migration at Cluster-Level**  
-    Invited by University of Southern California, Lithospheric Deformation Seminar, CA, USA (2026/11)  
-
-- **Causal Mechanisms of Induced Earthquakes in the Delaware Basin Revealed by Cluster-Level Microseismicity Characterization**  
-    Invited by UC Berkeley, BSL Seminar, CA, USA (2026/10)  
-
-- **Toward an AI-Enhanced Near-Real-Time Earthquake Cataloging System for the Southern California Seismic Network**  
-    Invited by Workshop for Large Earthquake Scientific Response, USGS-Caltech, USA (2026/10)  
-    & ANSS Seminar Series, online (2026/08)  
-    ANSS talk recording on [YouTube](https://www.youtube.com/watch?v=ME5cZfKUcLk&list=PLlWy4gPCl4ltY0dSl3xRWLNUW1WN4nOpt&index=1)  
-
-- **Special Seismic and Aseismic Slip Events Observed Along the East Anatolian Fault Zone (EAFZ)**  
-    Invited by School of Earth Sciences and Engineering, Nanjing University, China (2026/02)  
-
-### 2025  
-- **AI-PAL: Self-Supervised AI Phase Picking via Rule-based Algorithm for Generalized Earthquake Detection**  
-    [Keynote speaker](https://sites.google.com/view/slow2fast-earthquake-workshop/2025/plenary-sessions-2025?authuser=0) of the International Joint Workshop on Slow-to-Fast Earthquakes 2025, Kochi city, Japan (2025/09)  
-    & International Symposium on 1975 Haicheng Earthquakes, Shenyang, China (2025/07)  
-    
-- **Special Seismic and Aseismic Slip Events Observed Along the East Anatolian Fault Zone (EAFZ)**  
-    Invited by Earthquake Research Institute, the University of Tokyo, Japan (2025/09)  
-    & the Institute of Geology, CEA, Beijing, China (2025/07)
-
-- **How Not to be Fooled by Seismicity Depth Distribution: Lessons from the 2023 Kahramanmaraş (SE Turkey) aftershock sequence**  
-    Invited by the 6th Symposium of AI in Seismology, Enshi, Hubei, China (2025/07)
-
-### 2024  
-- **Abundant Non-Repeating Earthquakes Occurring Within Repeater Sequences on the Erkenek-Pütürge Fault (SE Turkey)**  
-    Invited by University of Southern California, Lithosphere Dynamics Seminar, CA, USA (2024/10)  
-    
-- **Localized for Generalized: a Novel Deep Learning Workflow for Constructing Long-Term Seismic Catalogs**  
-    Invited by Southern University of Science and Technology, Shenzhen, China (2024/07)  
-    & the Institute of Geophysics, CEA, Beijing, China (2024/07)  
-
-- **Resolving Long-Term Seismicity of the East Anatolian Fault Zone (EAFZ) with a Novel Deep Learning Workflow**  
-    Invited by Caltech Brownbag Seminar, CA, USA (2024/05)  
-
-### 2023  
-- **Seismological Characterization of Large Earthquakes and Fault Zones: on the 2023 Türkiye & 2008-2019 Ridgecrest-Coso**  
-    Invited by PKU, Institute of Geophysics, CEA, and China Earthquake Network Center (CENC) (2023/06)
-
-### 2022
-- **Seismological Characterization of the 2021 Yangbi Foreshock-Mainshock Sequence, Yunnan, China: More than a Triggered Cascade ([paper link](https://doi.org/10.1029/2022JB024534))**  
-    Invited by Institute of Geophysics, China Earthquake Administration & Young Earth Scientists, Chinese National Commission, online (2022/08)  
-    Vedio recording on [KouShare](https://www.koushare.com/video/videodetail/32234)  
-
-- **Online training on [PALM](https://doi.org/10.1785/0220210111)**  
-    Invited by University of Science and Technology of China, online (2022/08)  
-    Vedio recording on [KouShare](https://www.koushare.com/video/videodetail/31656)
-
-### 2021
-- **Online training on [PALM](https://doi.org/10.1785/0220210111)**  
-    Invited by Institute of Geophysics, China Earthquake Administration & Young Earth Scientists, Chinese National Commission, online (2021/10)  
-    Vedio recording on [KouShare](https://www.koushare.com/lives/room/549779)  
-
-- **Early Aftershock Catalog of the 2019 Ridgecrest, California Earthquake: Application of AI-based Detection and Location Architecture**  
-    Invited at the 2nd Symposium of AI in Seismology, Ocean University of China, Qingdao, China (2021/05)  
-
-### 2020
-- **Review of AI applications in earth science**  
-    Invited at the 1st Asia-Pacific Geophysics Student Conference: Bridging the Gap between Exploration and Solid-Earth Geophysics, online (2020/09)  
-
-### 2019
-- **Hybrid earthquake detection and phase picking algorithm using convolutional and recurrent neural networks ([paper link](https://doi.org/10.1785/0220180319))**  
-    Invited by Institute of Geophysics, CEA, Beijing, China (2019/10)  
-    & the 1st Symposium of AI in Seismology, Ocean University of China, Qingdao, China (2019/07)  
-
-### 2018
-- **AI-based earthquake detection and phase picking**  
-    Invited by Institute of Geophysics, CEA, Beijing, China (2018/10)  
-    & The Second Monitoring and Application Center, CEA, Xi'an, China (2018/09)  
-    & Peking University, Beijing, China (2018/04)  
 
 [back](./)

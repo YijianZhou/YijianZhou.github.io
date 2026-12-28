@@ -2,6 +2,8 @@
 layout: default
 title: Academic Experience
 ---
+[Appointments](#working-experience) · [Education](#education) · [Awards](#awards) · [Service](#services) · [Teaching and mentoring](#teaching-experience) · [Fieldwork](#field-experience)
+
 ## ACADEMIC APPOINTMENTS
 {:#working-experience}
 

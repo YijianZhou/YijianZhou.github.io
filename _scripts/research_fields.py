@@ -17,15 +17,16 @@ FIELDS = [
         ("Fault imaging with head waves", "10.1093/gji/ggad131"),
         ("Ridgecrest fault zone damage", "10.1785/0220250403"),
     ]),
-    ("Earthquake triggering and migration", "#a25218", [
-        ("Yangbi foreshock sequence", "10.1029/2022JB024534"),
-        ("Aftershock migration in Türkiye", "10.1016/j.eqs.2023.06.002"),
-        ("Dynamic triggering of silent slip", "10.1029/2024AV001457"),
-    ]),
-    ("Fault slip and rupture complexity", "#765399", [
+    ("Seismic source and scaling relationship", "#765399", [
+        ("Silent slip in Türkiye", "10.1029/2024AV001457"),
         ("Quasi-repeating earthquakes", "10.1029/2024GL114367"),
         ("Zhongdian rupture complexity", "10.1785/0220250259"),
         ("Repeater recurrence scaling", "10.1029/2025JB033433"),
+    ]),
+    ("Earthquake triggering mechanism", "#a25218", [
+        ("Yangbi foreshock triggering", "10.1029/2022JB024534"),
+        ("Aftershock migration in Türkiye", "10.1016/j.eqs.2023.06.002"),
+        ("Delaware Basin triggering", None),
     ]),
 ]
 
@@ -53,11 +54,18 @@ def draw():
         rows.append(f'<text x="0" y="{y}" fill="{color}" font-size="17" font-weight="bold">{escape(field)}</text>')
         y += 26
         rows.append(f'<path d="M49 {y-5} v{27*(len(works)-1)}" stroke="{color}" stroke-opacity=".45" stroke-width="1.5"/>')
-        for label, doi in sorted(works, key=lambda work: papers[work[1]][0]):
-            year, credit, title = papers[doi]
+        for label, doi in sorted(works, key=lambda work: papers[work[1]][0] if work[1] else "9999"):
+            if doi:
+                year, credit, title = papers[doi]
+                href = f"https://doi.org/{doi}"
+            else:
+                # The manuscript has no public DOI. Link to the research summary.
+                year, credit, title = "", "Under review", label
+                href = "./research.html#delaware-basin"
+            tooltip = f"{credit} ({year}). {title}" if year else f"{title} ({credit})"
             rows.extend([
-                f'<a href="https://doi.org/{doi}" transform="translate(0 {y})">',
-                f'<title>{escape(credit)} ({year}). {escape(title)}</title>',
+                f'<a href="{href}" transform="translate(0 {y})">',
+                f'<title>{escape(tooltip)}</title>',
                 '<rect y="-18" width="420" height="27" fill="transparent"/>',
                 f'<text y="0">{year}</text>',
                 f'<circle cx="49" cy="-5" r="4.5" fill="{color}"/>',
