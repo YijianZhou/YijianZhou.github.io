@@ -1,6 +1,13 @@
 theme: jekyll-theme-minimal
 title: Yijian ZHOU
 description: Observational Seismologist | Caltech
+orcid_url: https://orcid.org/0000-0002-7205-1769
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      image: /figures/research-overview.png
 email: zhouyj@caltech.edu
 scholar_url: "https://scholar.google.com/citations?user=JgxHkKgAAAAJ&hl=en"
 cv_url: https://drive.google.com/file/d/1qxP3qIfjwIv3MUzbjb9bTXZRAImYe3xr/view?usp=sharing

@@ -29,6 +29,10 @@ We identified 48 clusters with persistent migration, accounting for about two th
 
 [Cluster analysis code](https://github.com/YijianZhou/Cluster-Level-Seismicity-Characterization) · [Archived software](https://zenodo.org/records/21987467)
 
+### Future research interests
+
+When earthquakes spread along a fault, how can we tell whether fluid pressure, aseismic slip, or stress changes from earlier earthquakes are driving the migration? I want to compare natural and induced sequences using the same detection methods and test which mechanisms can explain both the timing and the direction of migration.
+
 * * *
 
 [All research topics](./research.html) · [Representative papers](./publications.html)

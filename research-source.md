@@ -23,7 +23,9 @@ The shortest recurrence times told us a different story. When we selected sequen
 
 [![How we distinguish simple repeater sequences from sequences with partial ruptures.](./figures/highlights/rupture-patches.png)](./figures/highlights/rupture-patches.png)
 
-How much of the same patch ruptures each time? On the Erkenek-Pütürge Fault in Türkiye, we found [quasi-repeaters](https://doi.org/10.1029/2024GL114367) in 30 of 43 repeating earthquake sequences. Their waveforms and the time differences between P and S arrivals suggest that some events ruptured only part of the patch.
+*[Zhou and Ghosh (2025)](https://doi.org/10.1029/2024GL114367) — Full and partial ruptures of a repeating fault patch.*
+
+How much of the same patch ruptures each time? On the Erkenek-Pütürge Fault in Türkiye, we found quasi-repeaters in 30 of 43 repeating earthquake sequences. Their waveforms and the time differences between P and S arrivals suggest that some events ruptured only part of the patch.
 
 [Quasi-repeater detection code](./software.html#quasi-repeater)
 

@@ -71,6 +71,10 @@ What can we learn from the first few seconds of a seismogram? Near the junction 
 
 Is the rock more damaged where a fault branches? After the 2019 Ridgecrest earthquake, two dense arrays recorded seismic waves trapped in the fault zone. The waves lost energy more rapidly at the branching southeastern end than along the straighter central segment. This suggests more fragmented rock near the rupture tip.
 
+### Future research interests
+
+How does the shape of a fault affect where it slips? I want to compare fault geometry, seismic wave speeds, and attenuation across different fault systems to test whether damaged zones and branching faults help explain where ruptures start or stop.
+
 * * *
 
 [All research topics](./research.html) · [Representative papers](./publications.html)

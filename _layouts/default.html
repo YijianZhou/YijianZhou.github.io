@@ -36,8 +36,12 @@
       .research-topics h3 { color: inherit; line-height: 1.3; margin-bottom: 12px; }
       .research-topics img { display: block; width: 100%; height: auto; }
       .research-topics a:is(:hover, :focus) h3 { text-decoration: underline; }
+      .profile h1 span { display: inline-block; font-size: .68em; font-weight: 400; }
+      section p:has(> a > img) + p:has(> em:only-child) { margin-top: -10px; font-size: .93em; }
       .pick { color: #996000; }
       @media screen and (min-width: 961px) {
+        .wrapper { width: 980px; max-width: 100%; }
+        section { width: calc(100% - 340px); }
         header { position: sticky; top: 20px; max-height: calc(100vh - 40px); overflow-y: auto; }
         nav { display: grid; gap: 1px; }
         footer { position: static; clear: both; }
@@ -55,6 +59,17 @@
         .profile h1 { order: -1; }
         .profile .identity { display: contents; }
       }
+      section a[aria-haspopup="dialog"] { cursor: zoom-in; }
+      body:has(#viewer[open]) { overflow: hidden; }
+      #viewer { width: 94vw; height: 90vh; height: 90dvh; padding: 0; border: 0; }
+      #viewer[open] { display: flex; flex-direction: column; }
+      #viewer::backdrop { background: rgb(10 21 33 / 80%); }
+      #viewer form { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; padding: 8px; margin: 0; }
+      #viewer button { background: white; border: 1px solid #ccc; color: #175c88; padding: 8px 11px; cursor: pointer; font: inherit; }
+      #viewer button:disabled { color: #888; cursor: default; }
+      #viewer form a { margin-left: auto; }
+      #viewer .canvas { overflow: auto; flex: 1; display: flex; background: #f4f6f8; }
+      #viewer img { margin: auto; flex: none; max-width: none; height: auto; }
     </style>
   </head>
   <body>
@@ -63,11 +78,12 @@
         <div class="profile">
           <img src="{{ site.logo | relative_url }}" width="270" height="270" alt="Yijian Zhou">
           <div class="identity">
-            <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+            <h1><a href="{{ '/' | relative_url }}">{{ site.title }} <span lang="zh-Hans">周一剑</span></a></h1>
             <p>{{ site.description }}</p>
             <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
               <a href="{{ site.scholar_url | escape }}">Google Scholar</a> ·
-              <a href="https://github.com/YijianZhou">GitHub</a></p>
+              <a href="https://github.com/YijianZhou">GitHub</a> ·
+              <a href="{{ site.orcid_url }}">ORCID</a></p>
           </div>
         </div>
         <nav aria-label="Main">
@@ -81,13 +97,26 @@
         {{ content }}
       </section>
       <footer>
-        <p><small>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
+        <p><small>Last updated <time datetime="{{ site.time | date: '%Y-%m-%d' }}">{{ site.time | date: '%B %e, %Y' }}</time><br>
+        Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small></p>
       </footer>
     </div>
+    <dialog id="viewer" aria-label="Enlarged research figure">
+      <form method="dialog">
+        <button type="button" data-zoom="-1" aria-label="Zoom out">−</button>
+        <button type="button" data-zoom="0">Fit</button>
+        <button type="button" data-zoom="1" aria-label="Zoom in">+</button>
+        <a target="_blank" rel="noopener">Original ↗</a>
+        <button autofocus>Close</button>
+      </form>
+      <div class="canvas" tabindex="0"><img alt=""></div>
+    </dialog>
+    <script src="{{ '/assets/js/figure-viewer.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
     <script>
       // Includes paper links in the inline research timeline.
       for (const link of document.querySelectorAll('a[href]:not([target]):not([download])')) {
+        if (link.hasAttribute('aria-haspopup')) continue;
         const url = new URL(link.getAttribute('href'), document.baseURI);
         if (!['http:', 'https:', 'file:'].includes(url.protocol)) continue;
         const attachment = /\.(pdf|bib|png|jpe?g|webp|svg)$/i.test(url.pathname);

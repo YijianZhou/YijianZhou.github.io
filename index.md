@@ -1,5 +1,7 @@
 ---
 layout: default
+title: Observational seismology at Caltech
+description: Yijian Zhou studies fault slip and earthquake triggering using high-resolution catalogs and develops open-source tools for seismic monitoring.
 ---
 ## About me:
 
@@ -26,17 +28,23 @@ We found two earthquakes hidden in the mainshocks’ seismic waves. The other si
 
 <p><a href="./figures/highlights/turkiye-slip.png"><img src="./figures/previews/turkiye-slip.webp" width="1100" height="885" loading="lazy" alt="Map and satellite radar images of eight shallow slip events in Türkiye, with the timing of each event relative to the mainshocks below."></a></p>
 
-*Figure 1 from [Luo et al. (2025), AGU Advances](https://doi.org/10.1029/2024AV001457). Red marks the two earthquakes and blue marks the six aseismic events.*
+*Figure 1 from Luo et al. (2025), AGU Advances. Red marks the two earthquakes and blue marks the six aseismic events.*
+
+[More about silent slip](./research-source.html#silent-slip) · [Paper](https://doi.org/10.1029/2024AV001457)
 
 ### How much do repeating earthquakes repeat?
-On the Erkenek-Pütürge Fault in southeastern Türkiye, we found [quasi-repeaters](https://doi.org/10.1029/2024GL114367) in 30 of 43 repeating earthquake sequences. Our observations suggest that sometimes the whole patch of the fault ruptures, and sometimes only part of it does.
+On the Erkenek-Pütürge Fault in southeastern Türkiye, we found quasi-repeaters in 30 of 43 repeating earthquake sequences. Our observations suggest that sometimes the whole patch of the fault ruptures, and sometimes only part of it does.
 
 [![Detection workflow and rupture sketches comparing simple repeater sequences with complex sequences containing quasi-repeaters.](./figures/highlights/rupture-patches.png)](./figures/highlights/rupture-patches.png)
 
+[More about quasi-repeaters](./research-source.html#quasi-repeaters) · [Paper](https://doi.org/10.1029/2024GL114367) · [Code](https://github.com/YijianZhou/Quasi-repeater)
+
 ### What triggers earthquakes in the Delaware Basin?
-We [tracked how clusters of small earthquakes moved](https://zenodo.org/records/21987467) through the basin. In the Reeves area, shallow seismicity declined without persistent migration. In the Culberson area, earthquakes slowly spread along deeper faults, suggesting that pressure from deep wastewater injection traveled into the crystalline basement.
+We tracked how clusters of small earthquakes moved through the basin. In the Reeves area, shallow seismicity declined without persistent migration. In the Culberson area, earthquakes slowly spread along deeper faults, suggesting that pressure from deep wastewater injection traveled into the crystalline basement.
 
 <p><a href="./figures/highlights/delaware-basin.png"><img src="./figures/previews/delaware-basin.webp" width="1100" height="792" loading="lazy" alt="Delaware Basin maps and cross sections comparing 2017–2021 with 2022–2025. Deep seismicity spreads as shallow seismicity declines."></a></p>
+
+[More about induced seismicity](./research-triggering.html#delaware-basin) · [Code](https://github.com/YijianZhou/Cluster-Level-Seismicity-Characterization) · [Zenodo](https://zenodo.org/records/21987467)
 
 * * *
 
