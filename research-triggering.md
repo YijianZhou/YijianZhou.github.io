@@ -1,0 +1,34 @@
+---
+layout: default
+title: Earthquake triggering mechanism
+parent: /research.html
+---
+[← All research topics](./research.html)
+
+## Earthquake triggering mechanism
+
+### Foreshock triggering at Yangbi
+{:#yangbi}
+
+<p><a href="./figures/highlights/yangbi.png"><img src="./figures/previews/yangbi.webp" width="1100" height="695" loading="lazy" alt="Migration of the Yangbi foreshocks and a model of how stress transfer and aseismic slip contributed to triggering."></a></p>
+
+*[Zhou et al. (2022), Fig. 10](https://doi.org/10.1029/2022JB024534)*
+
+Did one earthquake trigger the next at Yangbi? Three major foreshocks preceded the 2021 magnitude 6.1 Yangbi earthquake in southwestern China. We reconstructed their ruptures and calculated how each changed the stress on nearby faults. The stress changes could explain a cascade of earthquakes. But we also found three repeating earthquake sequences during the foreshock period and saw aftershock zones expand with time. These observations suggest that aseismic slip helped trigger the sequence too.
+
+### Induced seismicity in the Delaware Basin
+{:#delaware-basin}
+
+<p><a href="./figures/highlights/delaware-basin.png"><img src="./figures/previews/delaware-basin.webp" width="1100" height="792" loading="lazy" alt="Maps and cross sections of the Delaware Basin showing declining shallow seismicity near Reeves and expanding deep seismicity near Culberson."></a></p>
+
+*Zhou et al., under review*
+
+What triggered earthquakes in the Delaware Basin? In West Texas and southeastern New Mexico, we measured how earthquakes clustered in short bursts and tracked how each cluster spread over time.
+
+We identified 48 clusters with persistent migration, accounting for about two thirds of the earthquakes in our catalog. Most were in the Culberson area, where seismicity spread slowly along deep faults, often downward. This pattern suggests that pressure from deep wastewater injection traveled into faults in the crystalline basement.
+
+[Cluster analysis code](https://github.com/YijianZhou/Cluster-Level-Seismicity-Characterization) · [Archived software](https://zenodo.org/records/21987467)
+
+* * *
+
+[All research topics](./research.html) · [Representative papers](./publications.html)

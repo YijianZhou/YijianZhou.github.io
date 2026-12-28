@@ -61,7 +61,7 @@ def draw():
             else:
                 # The manuscript has no public DOI. Link to the research summary.
                 year, credit, title = "", "Under review", label
-                href = "./research.html#delaware-basin"
+                href = "./research-triggering.html#delaware-basin"
             tooltip = f"{credit} ({year}). {title}" if year else f"{title} ({credit})"
             rows.extend([
                 f'<a href="{href}" transform="translate(0 {y})">',
