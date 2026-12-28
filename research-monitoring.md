@@ -7,15 +7,29 @@ parent: /research.html
 
 ## AI and earthquake monitoring
 
-### Building local earthquake catalogs with PALM and AI-PAL
+### PALM: Finding small earthquakes with matched filtering
 
-[![AI-PAL uses local detections to train a phase picker and build a relocated catalog.](./figures/software/ai-pal.png)](./figures/software/ai-pal.png)
+[![PALM detects and locates earthquakes, then uses their waveforms as templates to find additional events.](./figures/software/palm.png)](./figures/software/palm.png)
 
-How do we know if a fault really became more active, or if we just got better at detecting earthquakes?
+How many small earthquakes can we find in continuous seismic recordings? I developed [PALM](./software.html#palm) to pick P and S arrivals, group them into earthquakes, and locate each event. We then use the waveforms of those earthquakes as templates to search for weaker events with similar signals.
 
-I developed [PALM](./software.html#palm) to detect and locate earthquakes and then use their waveforms to search for similar events. With [AI-PAL](./software.html#ai-pal), we use the initial detections to train a phase picker on local recordings. This lets us adapt the picker to a new region without labeling thousands of seismograms by hand.
+[PALM paper](https://doi.org/10.1785/0220210111) · [GitHub](https://github.com/YijianZhou/PALM)
 
-[PALM paper](https://doi.org/10.1785/0220210111) · [AI-PAL paper](https://doi.org/10.1029/2025JB031294)
+### AI-PAL: Training a phase picker on local data
+
+[![The original AI-PAL workflow trains a local phase picker on PAL detections and produces a relocated earthquake catalog.](./figures/software/ai-pal.png)](./figures/software/ai-pal.png)
+
+How do we train a picker for a new region without labeling thousands of seismograms by hand? In [AI-PAL](./software.html#ai-pal), we use the rule-based PAL algorithm to generate training examples from local recordings. We then run the trained picker on the continuous data and use PAL to associate its picks into earthquakes.
+
+[AI-PAL paper](https://doi.org/10.1029/2025JB031294) · [GitHub](https://github.com/YijianZhou/AI-PAL)
+
+### AI-PAL: An ensemble of phase pickers (ongoing work)
+
+<p><a href="./figures/software/ai-pal-ensemble.png"><img src="./figures/software/ai-pal-ensemble.png" width="1659" height="879" loading="lazy" alt="Four neural network architectures trained on local PAL labels and global CEED data produce eight pickers. The diagrams illustrate how their detections overlap."></a></p>
+
+What if different pickers recognize different kinds of earthquakes? In our current AI-PAL design, we train each of four neural network architectures twice, once on local examples labeled by PAL and once on the global CEED dataset. That gives us two groups of four pickers.
+
+We keep a pair of P and S arrivals if at least two pickers **within the same group** agree. The colored dots in panels c and d illustrate how the pickers might complement one another. Actual coverage will depend on the dataset.
 
 ### Near-real-time monitoring in Southern California
 

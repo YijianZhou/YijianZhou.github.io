@@ -17,7 +17,7 @@ FIELDS = [
         ("Fault imaging with head waves", "10.1093/gji/ggad131"),
         ("Ridgecrest fault zone damage", "10.1785/0220250403"),
     ]),
-    ("Seismic source and scaling relationship", "#765399", [
+    ("Seismic source complexity and scaling relationship", "#765399", [
         ("Silent slip in Türkiye", "10.1029/2024AV001457"),
         ("Quasi-repeating earthquakes", "10.1029/2024GL114367"),
         ("Zhongdian rupture complexity", "10.1785/0220250259"),

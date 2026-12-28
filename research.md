@@ -11,10 +11,10 @@ title: Research
   </a>
   <a id="structure" href="./research-structure.html">
     <h3>Fault zone structure and seismic hazard</h3>
-    <img src="./figures/previews/xiaojiang.webp" alt="Xiaojiang Fault seismicity at different depths">
+    <img src="./figures/previews/xiaojiang-model.webp" alt="Xiaojiang Fault model showing locked and partially locked patches, creep at depth and ductile shear in the lower crust.">
   </a>
   <a id="source" href="./research-source.html">
-    <h3>Seismic source and scaling relationship</h3>
+    <h3>Seismic source complexity and scaling relationship</h3>
     <img src="./figures/previews/repeater-scaling.webp" alt="Recurrence time versus seismic moment for repeating earthquakes">
   </a>
   <a id="triggering" href="./research-triggering.html">

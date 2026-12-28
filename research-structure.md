@@ -9,14 +9,20 @@ parent: /research.html
 
 [Xiaojiang](#xiaojiang) · [Yangbi](#yangbi) · [Türkiye](#turkiye) · [Deqin](#deqin) · [Xianshuihe–Anninghe](#head-waves) · [Ridgecrest](#ridgecrest)
 
-### Where are the small earthquakes along the Xiaojiang Fault?
+### Where does the Xiaojiang Fault lock or creep?
 {:#xiaojiang}
+
+<p><a href="./figures/highlights/xiaojiang-model.png"><img src="./figures/previews/xiaojiang-model.webp" width="1100" height="695" alt="Xiaojiang Fault model showing locked and partially locked patches, creep at depth and ductile shear in the lower crust."></a></p>
+
+*[Zhou et al. (2022), Fig. 10](https://doi.org/10.1016/j.tecto.2022.229364)*
+
+In our model of the Xiaojiang Fault, some shallow patches are locked while others are only partially locked. Deeper down, the fault creeps. How do the small earthquakes we record fit into this picture?
 
 <p><a href="./figures/highlights/xiaojiang.png"><img src="./figures/previews/xiaojiang.webp" width="1100" height="731" loading="lazy" alt="Shallow and deep earthquakes along the Xiaojiang Fault, with a comparison of locked and creeping sections."></a></p>
 
 *[Zhou et al. (2022), Fig. 4](https://doi.org/10.1016/j.tecto.2022.229364)*
 
-If we follow the small earthquakes, do we trace the main fault? Along the Xiaojiang Fault, we relocated about 13,000 earthquakes. The main fault was relatively quiet between large earthquakes. Many of the small earthquakes, including repeaters, lit up branches that cut across it.
+We relocated about 13,000 earthquakes. The main fault was relatively quiet between large earthquakes. Many of the small earthquakes, including repeaters, lit up branches that cut across it.
 
 ### Did the Yangbi foreshocks rupture the same fault as the mainshock?
 {:#yangbi}

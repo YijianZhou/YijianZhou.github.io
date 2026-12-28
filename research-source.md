@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Seismic source and scaling relationship
+title: Seismic source complexity and scaling relationship
 parent: /research.html
 ---
 [← All research topics](./research.html)
 
-## Seismic source and scaling relationship
+## Seismic source complexity and scaling relationship
 
 ### Repeater scaling
 {:#repeater-scaling}

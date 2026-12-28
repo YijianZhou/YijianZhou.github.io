@@ -52,7 +52,7 @@
 <text x="65" fill="#176496">Ridgecrest fault zone damage</text>
 <text x="419" text-anchor="end" fill="#505960">Liu et al.</text>
 </a>
-<text x="0" y="259" fill="#765399" font-size="17" font-weight="bold">Seismic source and scaling relationship</text>
+<text x="0" y="259" fill="#765399" font-size="17" font-weight="bold">Seismic source complexity and scaling relationship</text>
 <path d="M49 280 v81" stroke="#765399" stroke-opacity=".45" stroke-width="1.5"/>
 <a href="https://doi.org/10.1029/2024AV001457" transform="translate(0 285)">
 <title>Luo et al. (2025). A New Fault Slip Mode Unveiled in the Regional Dynamic Triggering of the 2023 Turkey Kahramanmaraş Earthquake Sequence</title>
