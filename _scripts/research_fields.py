@@ -14,8 +14,6 @@ FIELDS = [
     ]),
     ("Fault zone structure and seismic hazard", "#087668", [
         ("Xiaojiang interseismic activity", "10.1016/j.tecto.2022.229364"),
-        ("Fault imaging with head waves", "10.1093/gji/ggad131"),
-        ("Ridgecrest fault zone damage", "10.1785/0220250403"),
     ]),
     ("Seismic source complexity and scaling relationship", "#765399", [
         ("Silent slip in Türkiye", "10.1029/2024AV001457"),
@@ -33,11 +31,18 @@ FIELDS = [
 
 def references():
     papers = {}
+    featured = {doi for _, _, works in FIELDS for _, doi in works}
     for line in (ROOT / "publications.md").read_text(encoding="utf-8").splitlines():
+        starred = '★' in line
         line = re.sub(r'^<span [^>]*>★</span> ', "", line)
         match = re.search(r"\((\d{4})\)\. (.+?)\. \*[^*]+\*.*?https://doi.org/([^)]+)", line)
         if match:
             year, title, doi = match.groups()
+            # Luo et al. on silent slip is the sole exception to the authorship rule.
+            if (starred or doi in featured) and doi != "10.1029/2024AV001457":
+                byline = line[:match.start()].replace("<sup>†</sup>", "")
+                if not (byline.startswith("**Zhou, Y.**") or "**Y. Zhou**<sup>∗</sup>" in byline):
+                    raise ValueError(f"Check first or corresponding authorship for {doi}")
             authors = re.sub(r"<sup>.*?</sup>|\*", "", line[:match.start()]).strip()
             author = authors.split(",")[0]
             pair = re.fullmatch(r"[^,]+, [^,]+ (?:and|&) (?:\w\. )+(.+)", authors)

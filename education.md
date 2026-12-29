@@ -16,7 +16,7 @@ Advisor: Jean-Philippe Avouac
 Projects: Observation, statistics, and physical modelling of induced seismicity  
 
 ### 2023/07-2023/09, Graduate Student Intern  
-<img class="institution-logo reverse-logo" src="./figures/institutions/llnl.png" alt="">
+<img class="institution-logo" src="./figures/institutions/llnl.svg" alt="">
 Lawrence Livermore National Laboratory, Livermore, California  
 Advisors: Qingkai Kong & Arben Pitarka  
 Projects: Comparative studies on AI phase pickers  

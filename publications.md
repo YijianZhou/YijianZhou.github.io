@@ -28,7 +28,7 @@ Wang, Z., **Y. Zhou**<sup>∗</sup>, Y. Li, & L. Chang<sup>∗</sup> (2026). Sei
 
 **Zhou, Y.** & S. Zhou<sup>∗</sup> (2026). Rethinking the Advances and Challenges of Contemporary Auto-Cataloging Workflows: In the AI Processing Era. *Earth Science*; 51(2): 690–702. doi: [10.3799/dqkx.2025.177](https://doi.org/10.3799/dqkx.2025.177) (in Chinese) · [BibTeX](./citations/dqkx.2025.177.bib)
 
-<span class="pick" aria-label="Representative paper">★</span> Liu, W., **Y. Zhou**, & H. Yue (2026). Fault Damage Zones Q Value Determination From Spectra Decay Analysis and Its Application to the 2019 Ridgecrest Aftershock Sequence. *Seismological Research Letters*; doi: [10.1785/0220250403](https://doi.org/10.1785/0220250403) · [BibTeX](./citations/0220250403.bib)
+Liu, W., **Y. Zhou**, & H. Yue (2026). Fault Damage Zones Q Value Determination From Spectra Decay Analysis and Its Application to the 2019 Ridgecrest Aftershock Sequence. *Seismological Research Letters*; doi: [10.1785/0220250403](https://doi.org/10.1785/0220250403) · [BibTeX](./citations/0220250403.bib)
 
 <span class="pick" aria-label="Representative paper">★</span> **Zhou, Y.**<sup>∗</sup>, H. Ding, A. Ghosh, & Z. Ge (2025). AI-PAL: Self-Supervised AI Phase Picking via Rule-based Algorithm for Generalized Earthquake Detection. *Journal of Geophysical Research: Solid Earth*; 130(4): e2025JB031294. doi: [10.1029/2025JB031294](https://doi.org/10.1029/2025JB031294) · [BibTeX](./citations/2025JB031294.bib)
 
@@ -44,7 +44,7 @@ Wang, L., **Y. Zhou**<sup>∗</sup>, H. Meng<sup>∗</sup>, W. Pei, & S. Zhou (2
 
 Zhang, L., **Y. Zhou**<sup>∗</sup>, X. Zhang, A. Zhu, B. Li, S. Wang, ... & L. Fang<sup>∗</sup> (2023). 2022 M<sub>w</sub> 6.6 Luding, China, Earthquake: A Strong Continental Event Illuminating the Moxi Seismic Gap. *Seismological Research Letters*; 94 (5): 2129–2142. doi: [10.1785/0220220383](https://doi.org/10.1785/0220220383) · [BibTeX](./citations/0220220383.bib)
 
-<span class="pick" aria-label="Representative paper">★</span> Wang, L., **Y. Zhou**, S. Zhou<sup>∗</sup>, & H. Zhang (2023). Detection of Fault Zone Head Waves and the Fault Interface Imaging in the Xianshuihe-Anninghe Fault Zone (Eastern Tibetan Plateau). *Geophysical Journal International*; 234(2): 1157-1167. doi: [10.1093/gji/ggad131](https://doi.org/10.1093/gji/ggad131) · [BibTeX](./citations/ggad131.bib)
+Wang, L., **Y. Zhou**, S. Zhou<sup>∗</sup>, & H. Zhang (2023). Detection of Fault Zone Head Waves and the Fault Interface Imaging in the Xianshuihe-Anninghe Fault Zone (Eastern Tibetan Plateau). *Geophysical Journal International*; 234(2): 1157-1167. doi: [10.1093/gji/ggad131](https://doi.org/10.1093/gji/ggad131) · [BibTeX](./citations/ggad131.bib)
 
 <span class="pick" aria-label="Representative paper">★</span> **Zhou, Y.**<sup>∗</sup>, C. Ren, A. Ghosh, H. Meng, L. Fang<sup>∗</sup>, H. Yue, et al. (2022). Seismological Characterization of the 2021 Yangbi Foreshock-Mainshock Sequence, Yunnan, China: More than a Triggered Cascade. *Journal of Geophysical Research: Solid Earth*; 127(8): e2022JB024534. doi: [10.1029/2022JB024534](https://doi.org/10.1029/2022JB024534) · [BibTeX](./citations/2022JB024534.bib)
 
