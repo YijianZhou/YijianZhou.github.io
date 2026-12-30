@@ -25,6 +25,10 @@ Did one earthquake trigger the next at Yangbi? Three major foreshocks preceded t
 
 What triggered earthquakes in the Delaware Basin? In West Texas and southeastern New Mexico, we measured how earthquakes clustered in short bursts and tracked how each cluster spread over time.
 
+<p><a href="./figures/highlights/delaware-migration.png"><img src="./figures/highlights/delaware-migration.png" width="1112" height="829" loading="lazy" alt="Four panels showing earthquake depth and distance over time, distance quantiles in sliding windows, and fitted lines used to estimate migration velocities."></a></p>
+
+*[Zhou et al. (2026), preprint](https://doi.org/10.22541/essoar.15015017/v1) — To measure how fast the cluster spread, we tracked depth and distance quantiles in 100-day windows, shifting each window forward by 10 days.*
+
 We identified 48 clusters with persistent migration, accounting for about two thirds of the earthquakes in our catalog. Most were in the Culberson area, where seismicity spread slowly along deep faults, often downward. This pattern suggests that pressure from deep wastewater injection traveled into faults in the crystalline basement.
 
 [Cluster analysis code](https://github.com/YijianZhou/Cluster-Level-Seismicity-Characterization) · [Archived software](https://zenodo.org/records/21987467)

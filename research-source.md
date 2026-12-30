@@ -18,6 +18,10 @@ How often does an earthquake repeat? In our global study of repeating earthquake
 
 The shortest recurrence times told us a different story. When we selected sequences that repeat fairly regularly over long periods and accounted for differences in fault creep rates, we found a clear lower bound. The shortest recurrence time scaled with the cube root of seismic moment, just as the classic crack model predicts. We first saw this on the creeping San Andreas Fault and then found a similar pattern worldwide.
 
+<p><a href="./figures/highlights/repeater-scaling-model.png"><img src="./figures/previews/repeater-scaling-model.webp" width="1100" height="1516" loading="lazy" alt="Conceptual model of the lower bound on recurrence time and a comparison of slip estimates across repeater catalogs."></a></p>
+
+*[Wang et al. (2026), Fig. 12](https://doi.org/10.1029/2025JB033433) — Why might earthquakes of similar size take longer to repeat? Slower local creep, partial ruptures, and larger stress drops could all contribute.*
+
 ### Quasi-repeating earthquakes in Türkiye
 {:#quasi-repeaters}
 
@@ -25,7 +29,17 @@ The shortest recurrence times told us a different story. When we selected sequen
 
 *[Zhou and Ghosh (2025)](https://doi.org/10.1029/2024GL114367) — Full and partial ruptures of a repeating fault patch.*
 
-How much of the same patch ruptures each time? On the Erkenek-Pütürge Fault in Türkiye, we found quasi-repeaters in 30 of 43 repeating earthquake sequences. Their waveforms and the time differences between P and S arrivals suggest that some events ruptured only part of the patch.
+How much of the same patch ruptures each time? On the Erkenek-Pütürge Fault in Türkiye, we compared waveforms and the time between P and S arrivals across stations. These observations suggest that some earthquakes ruptured only part of the same fault patch.
+
+<figure class="repeater-map">
+  <a href="./figures/highlights/quasi-repeater-distribution.png"><img src="./figures/previews/quasi-repeater-distribution.webp" width="1100" height="664" loading="lazy" alt="Map, cross section, and timeline of repeater sequences along the Erkenek–Pütürge Fault in Türkiye."></a>
+  <figcaption>
+    <strong>30 of 43 sequences (≈70%) contained at least one quasi-repeater.</strong>
+    <div class="sequence-ratio" aria-hidden="true"><span></span></div>
+    <div class="sequence-key"><span>☆ With quasi-repeaters (30)</span><span>□ Repeaters only (13)</span></div>
+    <em><a href="https://doi.org/10.1029/2024GL114367">Zhou and Ghosh (2025), Fig. 2</a> — Distribution of repeating earthquakes before and after the 2023 M<sub>w</sub> 7.8 earthquake.</em>
+  </figcaption>
+</figure>
 
 [Quasi-repeater detection code](./software.html#quasi-repeater)
 
@@ -37,6 +51,10 @@ How much of the same patch ruptures each time? On the Erkenek-Pütürge Fault in
 *[Luo et al. (2025), Fig. 1](https://doi.org/10.1029/2024AV001457)*
 
 How much stress can a fault release quietly? After the 2023 earthquake doublet in Türkiye, we compared satellite radar images with seismic records. Two silent slip events stood out. We saw no clear high-frequency seismic waves or local aftershocks, yet their estimated stress drops were about 4–6 MPa, comparable to those of ordinary earthquakes.
+
+<p><a href="./figures/highlights/silent-slip-stress-drop.png"><img src="./figures/previews/silent-slip-stress-drop.webp" width="1100" height="761" loading="lazy" alt="Stress drop versus seismic moment for earthquakes and slow slip events. The blue diamonds labeled A1 and A2 overlap the range of ordinary earthquakes."></a></p>
+
+*[Luo et al. (2025), Fig. 4](https://doi.org/10.1029/2024AV001457) — The two silent events A1 and A2 had much larger stress drops than most slow slip events of similar size.*
 
 ### Future research interests
 {:#future}
