@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 444" width="100%" role="group" aria-label="Representative papers by field and year" font-family="Arial, sans-serif" font-size="15" fill="#283643">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 471" width="100%" role="group" aria-label="Representative papers by field and year" font-family="Arial, sans-serif" font-size="15" fill="#283643">
 <style>.research-timeline a:hover text, .research-timeline a:focus text {text-decoration: underline}</style>
-<text x="0" y="17" fill="#22669d" font-size="17" font-weight="bold">AI and earthquake monitoring</text>
-<path d="M49 38 v54" stroke="#22669d" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="0" y="17" fill="#22669d" font-size="17" font-weight="bold">AI and comprehensive earthquake catalogs</text>
+<path d="M49 38 v81" stroke="#22669d" stroke-opacity=".45" stroke-width="1.5"/>
 <a href="https://doi.org/10.1785/0220180319" transform="translate(0 43)">
 <title>Zhou et al. (2019). Hybrid Event Detection and Phase-Picking Algorithm Using Convolutional and Recurrent Neural Networks</title>
 <rect y="-18" width="420" height="27" fill="transparent"/>
@@ -26,9 +26,17 @@
 <text x="65" fill="#176496">AI-PAL self-supervised picking</text>
 <text x="419" text-anchor="end" fill="#505960">Zhou et al.</text>
 </a>
-<text x="0" y="138" fill="#087668" font-size="17" font-weight="bold">Fault zone structure and seismic hazard</text>
-<path d="M49 159 v0" stroke="#087668" stroke-opacity=".45" stroke-width="1.5"/>
-<a href="https://doi.org/10.1016/j.tecto.2022.229364" transform="translate(0 164)">
+<a href="https://doi.org/10.1029/2025JB032118" transform="translate(0 124)">
+<title>Wang et al. (2025). P-Wave First-Motion Polarity Determination Using Order Statistics and Entropy Theory (POSE) With Applications to Southeastern Tibetan Plateau</title>
+<rect y="-18" width="420" height="27" fill="transparent"/>
+<text y="0">2025</text>
+<circle cx="49" cy="-5" r="4.5" fill="#22669d"/>
+<text x="65" fill="#176496">POSE focal mechanisms</text>
+<text x="419" text-anchor="end" fill="#505960">Wang et al.</text>
+</a>
+<text x="0" y="165" fill="#087668" font-size="17" font-weight="bold">Fault zone structure and seismic hazard</text>
+<path d="M49 186 v27" stroke="#087668" stroke-opacity=".45" stroke-width="1.5"/>
+<a href="https://doi.org/10.1016/j.tecto.2022.229364" transform="translate(0 191)">
 <title>Zhou et al. (2022). Microseismicity along Xiaojiang Fault Zone (Southeastern Tibetan Plateau) and the Characterization of Interseismic Fault Behavior</title>
 <rect y="-18" width="420" height="27" fill="transparent"/>
 <text y="0">2022</text>
@@ -36,9 +44,17 @@
 <text x="65" fill="#176496">Xiaojiang interseismic activity</text>
 <text x="419" text-anchor="end" fill="#505960">Zhou et al.</text>
 </a>
-<text x="0" y="205" fill="#765399" font-size="17" font-weight="bold">Seismic source complexity and scaling relationship</text>
-<path d="M49 226 v81" stroke="#765399" stroke-opacity=".45" stroke-width="1.5"/>
-<a href="https://doi.org/10.1029/2024AV001457" transform="translate(0 231)">
+<a href="https://doi.org/10.1016/j.eqs.2023.06.002" transform="translate(0 218)">
+<title>Ding et al. (2023). High-Resolution Seismicity Imaging and Early Aftershocks Migration of the 2023 Kahramanmaraş (SE Türkiye) Mw 7.9 &amp; 7.8 Earthquake Doublet</title>
+<rect y="-18" width="420" height="27" fill="transparent"/>
+<text y="0">2023</text>
+<circle cx="49" cy="-5" r="4.5" fill="#087668"/>
+<text x="65" fill="#176496">Fault geometry in Türkiye</text>
+<text x="419" text-anchor="end" fill="#505960">Ding et al.</text>
+</a>
+<text x="0" y="259" fill="#765399" font-size="17" font-weight="bold">Seismic source complexity and scaling relationship</text>
+<path d="M49 280 v81" stroke="#765399" stroke-opacity=".45" stroke-width="1.5"/>
+<a href="https://doi.org/10.1029/2024AV001457" transform="translate(0 285)">
 <title>Luo et al. (2025). A New Fault Slip Mode Unveiled in the Regional Dynamic Triggering of the 2023 Turkey Kahramanmaraş Earthquake Sequence</title>
 <rect y="-18" width="420" height="27" fill="transparent"/>
 <text y="0">2025</text>
@@ -46,7 +62,7 @@
 <text x="65" fill="#176496">Silent slip in Türkiye</text>
 <text x="419" text-anchor="end" fill="#505960">Luo et al.</text>
 </a>
-<a href="https://doi.org/10.1029/2024GL114367" transform="translate(0 258)">
+<a href="https://doi.org/10.1029/2024GL114367" transform="translate(0 312)">
 <title>Zhou &amp; Ghosh (2025). Abundant Quasi-Repeating Earthquakes Occurring Within Repeater Sequences on the Erkenek-Pütürge Fault (SE Turkey)</title>
 <rect y="-18" width="420" height="27" fill="transparent"/>
 <text y="0">2025</text>
@@ -54,7 +70,7 @@
 <text x="65" fill="#176496">Quasi-repeating earthquakes</text>
 <text x="419" text-anchor="end" fill="#505960">Zhou &amp; Ghosh</text>
 </a>
-<a href="https://doi.org/10.1785/0220250259" transform="translate(0 285)">
+<a href="https://doi.org/10.1785/0220250259" transform="translate(0 339)">
 <title>Wang et al. (2025). Source Complexity and Faulting Heterogeneity of the 2024 Mw 4.8 Zhongdian Earthquake, Yunnan, China</title>
 <rect y="-18" width="420" height="27" fill="transparent"/>
 <text y="0">2025</text>
@@ -62,7 +78,7 @@
 <text x="65" fill="#176496">Zhongdian rupture complexity</text>
 <text x="419" text-anchor="end" fill="#505960">Wang et al.</text>
 </a>
-<a href="https://doi.org/10.1029/2025JB033433" transform="translate(0 312)">
+<a href="https://doi.org/10.1029/2025JB033433" transform="translate(0 366)">
 <title>Wang et al. (2026). Reinterpreting the Recurrence Time–Moment Relation of Global Repeating Earthquakes: A Scattered Data Cloud Bounded by Crack-model Physics</title>
 <rect y="-18" width="420" height="27" fill="transparent"/>
 <text y="0">2026</text>
@@ -70,9 +86,9 @@
 <text x="65" fill="#176496">Repeater recurrence scaling</text>
 <text x="419" text-anchor="end" fill="#505960">Wang et al.</text>
 </a>
-<text x="0" y="353" fill="#a25218" font-size="17" font-weight="bold">Earthquake triggering mechanism</text>
-<path d="M49 374 v54" stroke="#a25218" stroke-opacity=".45" stroke-width="1.5"/>
-<a href="https://doi.org/10.1029/2022JB024534" transform="translate(0 379)">
+<text x="0" y="407" fill="#a25218" font-size="17" font-weight="bold">Earthquake triggering mechanism</text>
+<path d="M49 428 v27" stroke="#a25218" stroke-opacity=".45" stroke-width="1.5"/>
+<a href="https://doi.org/10.1029/2022JB024534" transform="translate(0 433)">
 <title>Zhou et al. (2022). Seismological Characterization of the 2021 Yangbi Foreshock-Mainshock Sequence, Yunnan, China: More than a Triggered Cascade</title>
 <rect y="-18" width="420" height="27" fill="transparent"/>
 <text y="0">2022</text>
@@ -80,15 +96,7 @@
 <text x="65" fill="#176496">Yangbi foreshock triggering</text>
 <text x="419" text-anchor="end" fill="#505960">Zhou et al.</text>
 </a>
-<a href="https://doi.org/10.1016/j.eqs.2023.06.002" transform="translate(0 406)">
-<title>Ding et al. (2023). High-Resolution Seismicity Imaging and Early Aftershocks Migration of the 2023 Kahramanmaraş (SE Türkiye) Mw 7.9 &amp; 7.8 Earthquake Doublet</title>
-<rect y="-18" width="420" height="27" fill="transparent"/>
-<text y="0">2023</text>
-<circle cx="49" cy="-5" r="4.5" fill="#a25218"/>
-<text x="65" fill="#176496">Aftershock migration in Türkiye</text>
-<text x="419" text-anchor="end" fill="#505960">Ding et al.</text>
-</a>
-<a href="https://doi.org/10.22541/essoar.15015017/v1" transform="translate(0 433)">
+<a href="https://doi.org/10.22541/essoar.15015017/v1" transform="translate(0 460)">
 <title>Zhou et al. (2026). Inferring Induced Seismicity Triggering Mechanisms in the Delaware Basin from Cluster-Level Burstiness and Migration</title>
 <rect y="-18" width="420" height="27" fill="transparent"/>
 <text y="0">2026</text>

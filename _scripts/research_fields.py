@@ -7,13 +7,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = [
-    ("AI and earthquake monitoring", "#22669d", [
+    ("AI and comprehensive earthquake catalogs", "#22669d", [
         ("Neural phase picking", "10.1785/0220180319"),
         ("PALM earthquake cataloging", "10.1785/0220210111"),
         ("AI-PAL self-supervised picking", "10.1029/2025JB031294"),
+        ("POSE focal mechanisms", "10.1029/2025JB032118"),
     ]),
     ("Fault zone structure and seismic hazard", "#087668", [
         ("Xiaojiang interseismic activity", "10.1016/j.tecto.2022.229364"),
+        ("Fault geometry in Türkiye", "10.1016/j.eqs.2023.06.002"),
     ]),
     ("Seismic source complexity and scaling relationship", "#765399", [
         ("Silent slip in Türkiye", "10.1029/2024AV001457"),
@@ -23,7 +25,6 @@ FIELDS = [
     ]),
     ("Earthquake triggering mechanism", "#a25218", [
         ("Yangbi foreshock triggering", "10.1029/2022JB024534"),
-        ("Aftershock migration in Türkiye", "10.1016/j.eqs.2023.06.002"),
         ("Delaware Basin (preprint)", "10.22541/essoar.15015017/v1"),
     ]),
 ]

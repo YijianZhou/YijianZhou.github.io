@@ -1,11 +1,13 @@
 ---
 layout: default
-title: AI and earthquake monitoring
+title: AI and comprehensive earthquake catalogs
 parent: /research.html
 ---
 [← All research topics](./research.html)
 
-## AI and earthquake monitoring
+## AI and comprehensive earthquake catalogs
+
+When and where did an earthquake occur? How large was the rupture, and how did the fault slip? I want to build earthquake catalogs that answer all of these questions by combining precise locations with source parameters such as seismic moment and stress drop, as well as focal mechanisms.
 
 ### PALM: Finding small earthquakes with matched filtering
 
@@ -36,6 +38,18 @@ How do we train a picker for a new region without labeling thousands of seismogr
 What if different pickers recognize different kinds of earthquakes? In our current AI-PAL design, we train each of four neural network architectures twice, once on local examples labeled by PAL and once on the global CEED dataset. That gives us two groups of four pickers.
 
 We keep a pair of P and S arrivals if at least two pickers **within the same group** agree.
+
+### POSE: From P-wave first motions to focal mechanisms
+
+<p><a href="./figures/highlights/pose.png"><img src="./figures/previews/pose.webp" width="1100" height="543" loading="lazy" alt="Maps and triangular diagrams comparing focal mechanisms from POSE with previously published solutions in the southeastern Tibetan Plateau."></a></p>
+
+*[Wang et al. (2025), Fig. 9](https://doi.org/10.1029/2025JB032118) — Focal mechanisms from POSE (2013–2019) and earlier studies (2000–2021).*
+
+When the P wave arrives, does the ground first move up or down? Combining these first motions across stations helps us determine how the fault slipped, even for small earthquakes.
+
+We developed POSE, a rule-based picker that uses order statistics and entropy to determine P-wave polarities. In the southeastern Tibetan Plateau, we obtained about twice as many focal mechanisms with POSE as with the deep learning picker APP. In Southern California, the two methods yielded similar numbers of solutions.
+
+[POSE paper](https://doi.org/10.1029/2025JB032118) · [BibTeX](./citations/2025JB032118.bib)
 
 ### Near-real-time monitoring in Southern California
 

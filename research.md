@@ -4,11 +4,11 @@ title: Research
 ---
 ## RESEARCH
 
-I develop AI tools to find small earthquakes in recordings from large seismic networks. I use those earthquakes to map faults, study how ruptures grow, and investigate what triggers slip in natural and induced earthquake sequences.
+I develop AI tools to find small earthquakes in recordings from large seismic networks. I combine earthquake locations with source parameters and focal mechanisms to map faults, study how ruptures grow, and investigate what triggers natural and induced earthquakes.
 
 <div class="research-topics">
   <a id="monitoring" href="./research-monitoring.html">
-    <h3>AI and earthquake monitoring</h3>
+    <h3>AI and comprehensive earthquake catalogs</h3>
     <img src="./figures/software/ai-pal.png" alt="AI-PAL detection and location workflow">
   </a>
   <a id="structure" href="./research-structure.html">
