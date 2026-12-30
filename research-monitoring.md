@@ -41,13 +41,19 @@ We keep a pair of P and S arrivals if at least two pickers **within the same gro
 
 ### POSE: From P-wave first motions to focal mechanisms
 
+<p><a href="./figures/highlights/pose-workflow.png"><img src="./figures/previews/pose-workflow.webp" width="1100" height="947" loading="lazy" alt="Four steps in the POSE workflow, from a vertical seismogram to estimated probabilities of upward and downward P-wave first motion."></a></p>
+
+*[Wang et al. (2025), Fig. 1](https://doi.org/10.1029/2025JB032118) — How POSE estimates the probability that the first P-wave motion is up or down.*
+
+When the P wave arrives, does the ground first move up or down? Combining these first motions across stations helps us determine how the fault slipped, even for small earthquakes.
+
+We developed POSE, a rule-based picker that uses order statistics and entropy to determine P-wave polarities.
+
 <p><a href="./figures/highlights/pose.png"><img src="./figures/previews/pose.webp" width="1100" height="543" loading="lazy" alt="Maps and triangular diagrams comparing focal mechanisms from POSE with previously published solutions in the southeastern Tibetan Plateau."></a></p>
 
 *[Wang et al. (2025), Fig. 9](https://doi.org/10.1029/2025JB032118) — Focal mechanisms from POSE (2013–2019) and earlier studies (2000–2021).*
 
-When the P wave arrives, does the ground first move up or down? Combining these first motions across stations helps us determine how the fault slipped, even for small earthquakes.
-
-We developed POSE, a rule-based picker that uses order statistics and entropy to determine P-wave polarities. In the southeastern Tibetan Plateau, we obtained about twice as many focal mechanisms with POSE as with the deep learning picker APP. In Southern California, the two methods yielded similar numbers of solutions.
+In the southeastern Tibetan Plateau, we obtained about twice as many focal mechanisms with POSE as with the deep learning picker APP. In Southern California, the two methods yielded similar numbers of solutions.
 
 [POSE paper](https://doi.org/10.1029/2025JB032118) · [BibTeX](./citations/2025JB032118.bib)
 

@@ -10,11 +10,17 @@ parent: /research.html
 ### Foreshock triggering at Yangbi
 {:#yangbi}
 
+<p><a href="./figures/highlights/yangbi-geometry.png"><img src="./figures/previews/yangbi-geometry.webp" width="1100" height="519" loading="lazy" alt="Map and fault model showing the Yangbi mainshock and three major foreshocks on two faults."></a></p>
+
+*[Zhou et al. (2022), Fig. 6](https://doi.org/10.1029/2022JB024534)*
+
+Did one earthquake trigger the next at Yangbi? Three major foreshocks preceded the 2021 magnitude 6.1 Yangbi earthquake in southwestern China. We reconstructed their ruptures and calculated how each changed the stress on nearby faults. The stress changes could explain a cascade of earthquakes.
+
 <p><a href="./figures/highlights/yangbi.png"><img src="./figures/previews/yangbi.webp" width="1100" height="695" loading="lazy" alt="Migration of the Yangbi foreshocks and a model of how stress transfer and aseismic slip contributed to triggering."></a></p>
 
 *[Zhou et al. (2022), Fig. 10](https://doi.org/10.1029/2022JB024534)*
 
-Did one earthquake trigger the next at Yangbi? Three major foreshocks preceded the 2021 magnitude 6.1 Yangbi earthquake in southwestern China. We reconstructed their ruptures and calculated how each changed the stress on nearby faults. The stress changes could explain a cascade of earthquakes. But we also found three repeating earthquake sequences during the foreshock period and saw aftershock zones expand with time. These observations suggest that aseismic slip helped trigger the sequence too.
+But we also found three repeating earthquake sequences during the foreshock period and saw aftershock zones expand with time. These observations suggest that aseismic slip helped trigger the sequence too.
 
 ### Induced seismicity in the Delaware Basin
 {:#delaware-basin}

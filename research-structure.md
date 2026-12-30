@@ -27,9 +27,9 @@ We relocated about 13,000 earthquakes. The main fault was relatively quiet betwe
 ### Did the Yangbi foreshocks rupture the same fault as the mainshock?
 {:#yangbi}
 
-<p><a href="./figures/highlights/yangbi-geometry.png"><img src="./figures/previews/yangbi-geometry.webp" width="1100" height="519" loading="lazy" alt="Map and fault model showing the Yangbi mainshock and three major foreshocks on two faults."></a></p>
+<p><a href="./figures/highlights/yangbi-ruptures.png"><img src="./figures/previews/yangbi-ruptures.webp" width="1100" height="1158" loading="lazy" alt="Map and cross sections of the Yangbi sequence showing the two fault planes and the rupture areas of the foreshocks."></a></p>
 
-*[Zhou et al. (2022), Fig. 6](https://doi.org/10.1029/2022JB024534)*
+*[Zhou et al. (2022), Fig. 7](https://doi.org/10.1029/2022JB024534)*
 
 Two of them did. In 2021, the magnitude 6.1 Yangbi mainshock and the two smaller foreshocks ruptured a nearly vertical fault that had not been mapped before the earthquake. The largest foreshock ruptured a mapped fault dipping to the northeast. Getting this geometry right helped us work out [how one earthquake might have triggered the next](./research-triggering.html#yangbi).
 
