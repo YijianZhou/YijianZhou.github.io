@@ -10,13 +10,13 @@ parent: /research.html
 ### Foreshock triggering at Yangbi
 {:#yangbi}
 
-<p><a href="./figures/highlights/yangbi-geometry.png"><img src="./figures/previews/yangbi-geometry.webp" width="1100" height="519" loading="lazy" alt="Map and fault model showing the Yangbi mainshock and three major foreshocks on two faults."></a></p>
+<p><a href="./figures/highlights/yangbi-geometry.png"><img src="./figures/previews/yangbi-geometry.webp" width="1100" height="536" loading="lazy" alt="Map and fault model showing the Yangbi mainshock and three major foreshocks on two faults."></a></p>
 
 *[Zhou et al. (2022), Fig. 6](https://doi.org/10.1029/2022JB024534)*
 
 Did one earthquake trigger the next at Yangbi? Three major foreshocks preceded the 2021 magnitude 6.1 Yangbi earthquake in southwestern China. We reconstructed their ruptures and calculated how each changed the stress on nearby faults. The stress changes could explain a cascade of earthquakes.
 
-<p><a href="./figures/highlights/yangbi.png"><img src="./figures/previews/yangbi.webp" width="1100" height="695" loading="lazy" alt="Migration of the Yangbi foreshocks and a model of how stress transfer and aseismic slip contributed to triggering."></a></p>
+<p><a href="./figures/highlights/yangbi.png"><img src="./figures/previews/yangbi.webp" width="1100" height="692" loading="lazy" alt="Migration of the Yangbi foreshocks and a model of how stress transfer and aseismic slip contributed to triggering."></a></p>
 
 *[Zhou et al. (2022), Fig. 10](https://doi.org/10.1029/2022JB024534)*
 
@@ -31,7 +31,7 @@ But we also found three repeating earthquake sequences during the foreshock peri
 
 What triggered earthquakes in the Delaware Basin? In West Texas and southeastern New Mexico, we measured how earthquakes clustered in short bursts and tracked how each cluster spread over time.
 
-<p><a href="./figures/highlights/delaware-migration.png"><img src="./figures/highlights/delaware-migration.png" width="1112" height="829" loading="lazy" alt="Four panels showing earthquake depth and distance over time, distance quantiles in sliding windows, and fitted lines used to estimate migration velocities."></a></p>
+<p><a href="./figures/highlights/delaware-migration.jpg"><img src="./figures/previews/delaware-migration.webp" width="1100" height="824" loading="lazy" alt="Four panels showing earthquake depth and distance over time, distance quantiles in sliding windows, and fitted lines used to estimate migration velocities."></a></p>
 
 *[Zhou et al. (2026), preprint](https://doi.org/10.22541/essoar.15015017/v1) — To measure how fast the cluster spread, we tracked depth and distance quantiles in 100-day windows, shifting each window forward by 10 days.*
 

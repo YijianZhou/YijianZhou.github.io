@@ -12,13 +12,13 @@ parent: /research.html
 ### Where does the Xiaojiang Fault lock or creep?
 {:#xiaojiang}
 
-<p><a href="./figures/highlights/xiaojiang-model.png"><img src="./figures/previews/xiaojiang-model.webp" width="1100" height="695" alt="Xiaojiang Fault model showing locked and partially locked patches, creep at depth and ductile shear in the lower crust."></a></p>
+<p><a href="./figures/highlights/xiaojiang-model.png"><img src="./figures/previews/xiaojiang-model.webp" width="1100" height="691" alt="Xiaojiang Fault model showing locked and partially locked patches, creep at depth and ductile shear in the lower crust."></a></p>
 
 *[Zhou et al. (2022), Fig. 10](https://doi.org/10.1016/j.tecto.2022.229364)*
 
 In our model of the Xiaojiang Fault, some shallow patches are locked while others are only partially locked. Deeper down, the fault creeps. How do the small earthquakes we record fit into this picture?
 
-<p><a href="./figures/highlights/xiaojiang.png"><img src="./figures/previews/xiaojiang.webp" width="1100" height="731" loading="lazy" alt="Shallow and deep earthquakes along the Xiaojiang Fault, with a comparison of locked and creeping sections."></a></p>
+<p><a href="./figures/highlights/xiaojiang.png"><img src="./figures/previews/xiaojiang.webp" width="1100" height="729" loading="lazy" alt="Shallow and deep earthquakes along the Xiaojiang Fault, with a comparison of locked and creeping sections."></a></p>
 
 *[Zhou et al. (2022), Fig. 4](https://doi.org/10.1016/j.tecto.2022.229364)*
 
@@ -27,7 +27,7 @@ We relocated about 13,000 earthquakes. The main fault was relatively quiet betwe
 ### Did the Yangbi foreshocks rupture the same fault as the mainshock?
 {:#yangbi}
 
-<p><a href="./figures/highlights/yangbi-ruptures.png"><img src="./figures/previews/yangbi-ruptures.webp" width="1100" height="1158" loading="lazy" alt="Map and cross sections of the Yangbi sequence showing the two fault planes and the rupture areas of the foreshocks."></a></p>
+<p><a href="./figures/highlights/yangbi-ruptures.png"><img src="./figures/previews/yangbi-ruptures.webp" width="1100" height="1174" loading="lazy" alt="Map and cross sections of the Yangbi sequence showing the two fault planes and the rupture areas of the foreshocks."></a></p>
 
 *[Zhou et al. (2022), Fig. 7](https://doi.org/10.1029/2022JB024534)*
 
@@ -36,7 +36,7 @@ Two of them did. In 2021, the magnitude 6.1 Yangbi mainshock and the two smaller
 ### How deep were the aftershocks in southeastern Türkiye?
 {:#turkiye}
 
-<p><a href="./figures/highlights/turkiye-geometry.png"><img src="./figures/previews/turkiye-geometry.webp" width="1100" height="641" loading="lazy" alt="Map and cross sections showing the depths and dips of aftershock zones along the East Anatolian and Sürgü faults."></a></p>
+<p><a href="./figures/highlights/turkiye-geometry.png"><img src="./figures/previews/turkiye-geometry.webp" width="1100" height="650" loading="lazy" alt="Map and cross sections showing the depths and dips of aftershock zones along the East Anatolian and Sürgü faults."></a></p>
 
 *[Ding et al. (2023), Fig. 2](https://doi.org/10.1016/j.eqs.2023.06.002)*
 
@@ -45,7 +45,7 @@ We used [PALM](./software.html#palm) to locate the early aftershocks of the 2023
 ### A hidden fault beneath Deqin
 {:#deqin}
 
-<p><a href="./figures/highlights/deqin.png"><img src="./figures/previews/deqin.webp" width="1100" height="872" loading="lazy" alt="Relocated Deqin aftershocks outlining two fault planes that meet at depth."></a></p>
+<p><a href="./figures/highlights/deqin.png"><img src="./figures/previews/deqin.webp" width="1100" height="890" loading="lazy" alt="Relocated Deqin aftershocks outlining two fault planes that meet at depth."></a></p>
 
 *[Wang et al. (2026), Fig. 4](https://doi.org/10.1016/j.tecto.2026.231219)*
 

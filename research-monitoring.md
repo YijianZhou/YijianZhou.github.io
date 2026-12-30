@@ -49,7 +49,7 @@ When the P wave arrives, does the ground first move up or down? Combining these 
 
 We developed POSE, a rule-based picker that uses order statistics and entropy to determine P-wave polarities.
 
-<p><a href="./figures/highlights/pose.png"><img src="./figures/previews/pose.webp" width="1100" height="543" loading="lazy" alt="Maps and triangular diagrams comparing focal mechanisms from POSE with previously published solutions in the southeastern Tibetan Plateau."></a></p>
+<p><a href="./figures/highlights/pose.png"><img src="./figures/previews/pose.webp" width="1100" height="529" loading="lazy" alt="Maps and triangular diagrams comparing focal mechanisms from POSE with previously published solutions in the southeastern Tibetan Plateau."></a></p>
 
 *[Wang et al. (2025), Fig. 9](https://doi.org/10.1029/2025JB032118) — Focal mechanisms from POSE (2013–2019) and earlier studies (2000–2021).*
 

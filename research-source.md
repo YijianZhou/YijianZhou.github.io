@@ -10,7 +10,7 @@ parent: /research.html
 ### Repeater scaling
 {:#repeater-scaling}
 
-<p><a href="./figures/highlights/repeater-scaling.png"><img src="./figures/previews/repeater-scaling.webp" width="1100" height="1273" loading="lazy" alt="Recurrence time versus seismic moment for repeating earthquakes worldwide and in four regions. The lower bound has a slope of one third on logarithmic axes."></a></p>
+<p><a href="./figures/highlights/repeater-scaling.png"><img src="./figures/previews/repeater-scaling.webp" width="1100" height="1286" loading="lazy" alt="Recurrence time versus seismic moment for repeating earthquakes worldwide and in four regions. The lower bound has a slope of one third on logarithmic axes."></a></p>
 
 *[Wang et al. (2026), Fig. 8](https://doi.org/10.1029/2025JB033433)*
 
@@ -32,7 +32,7 @@ The shortest recurrence times told us a different story. When we selected sequen
 How much of the same patch ruptures each time? On the Erkenek-Pütürge Fault in Türkiye, we compared waveforms and the time between P and S arrivals across stations. These observations suggest that some earthquakes ruptured only part of the same fault patch.
 
 <figure class="repeater-map">
-  <a href="./figures/highlights/quasi-repeater-distribution.png"><img src="./figures/previews/quasi-repeater-distribution.webp" width="1100" height="664" loading="lazy" alt="Map, cross section, and timeline of repeater sequences along the Erkenek–Pütürge Fault in Türkiye."></a>
+  <a href="./figures/highlights/quasi-repeater-distribution.png"><img src="./figures/previews/quasi-repeater-distribution.webp" width="1100" height="653" loading="lazy" alt="Map, cross section, and timeline of repeater sequences along the Erkenek–Pütürge Fault in Türkiye."></a>
   <figcaption>
     <strong>30 of 43 sequences (≈70%) contained at least one quasi-repeater.</strong>
     <div class="sequence-ratio" aria-hidden="true"><span></span></div>
@@ -52,7 +52,7 @@ How much of the same patch ruptures each time? On the Erkenek-Pütürge Fault in
 
 How much stress can a fault release quietly? After the 2023 earthquake doublet in Türkiye, we compared satellite radar images with seismic records. Two silent slip events stood out. We saw no clear high-frequency seismic waves or local aftershocks, yet their estimated stress drops were about 4–6 MPa, comparable to those of ordinary earthquakes.
 
-<p><a href="./figures/highlights/silent-slip-stress-drop.png"><img src="./figures/previews/silent-slip-stress-drop.webp" width="1100" height="761" loading="lazy" alt="Stress drop versus seismic moment for earthquakes and slow slip events. The blue diamonds labeled A1 and A2 overlap the range of ordinary earthquakes."></a></p>
+<p><a href="./figures/highlights/silent-slip-stress-drop.png"><img src="./figures/previews/silent-slip-stress-drop.webp" width="1100" height="762" loading="lazy" alt="Stress drop versus seismic moment for earthquakes and slow slip events. The blue diamonds labeled A1 and A2 overlap the range of ordinary earthquakes."></a></p>
 
 *[Luo et al. (2025), Fig. 4](https://doi.org/10.1029/2024AV001457) — The two silent events A1 and A2 had much larger stress drops than most slow slip events of similar size.*
 
